@@ -32,4 +32,4 @@ Whichever way founders choose to transition from Sweat Tokens to governance toke
 
 ## Shaping the contracts workflows
 
-In the [Budgeting and Contributor Rewards workflows](https://github.com/SporosDAO/sweat-token/wiki/Budgeting-and-Contributor-Rewards-workflows) we started defining how the inner smart contracts should interact to enable a seamless experience to founders and contributors. 
+In the [Budgeting and Contributor Rewards workflows](https://github.com/SporosDAO/sweat-token/wiki/Budgeting-and-Contributor-Rewards-workflows) page there is the ongoing work of defining how the inner smart contracts should interact to enable a seamless experience to founders and contributors. 
