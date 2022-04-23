@@ -17,3 +17,6 @@ There are several reasons for using NFT to uniquely record on chain the service 
 1. It gives the contributor ability to build an on-chain, censorship resistant professional portfolio and reputation based on work accomplishments.
 2. It provides the DAO with ability to build on-chain reputation for working with contributors.
 3. It provides valuable accountability data about spending of DAO tokens. This data is useful for DAO-wide governance and accountability but it can also be useful for legal reference and tax related bookkeeping.
+
+
+Note: Contract can be an extension of [LexLocker](https://github.com/lexDAO/LexLockerV2)
