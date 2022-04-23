@@ -1,6 +1,8 @@
 
 This page documents the on-chain budgeting and rewards flows between DAOs, voting members and contributors.
 
+The design suggested below aims to complement the [Sweat Token UX workflows](https://www.figma.com/file/Vni2fcQsaM0tS390Yd1tTa/SweatToken?node-id=0%3A1).
+
 # Budgeting
 
 [![](https://mermaid.ink/img/pako:eNp1kb1uwzAMhF-F0JQCzgtoCFAgHdMW6KqFsS6yWptSZTlAEeTdy7Ty0p_tQH1HHcmL6ZOHsWbG-wLpsY8cCk9Onkt6RV_pwMIBZbvbtYqlvoArNiHxOHd0XHxA7ciD_RgFd04eUwWVGIZK6UQ_OlnKBZkLiMWrTjnNqmlQnkacMd6KN8dfIfb3T3Y1bdqz_njAdESZtyvBWZkzNt8kj79CNYP2QplipTlDfJTwLzdGxeCppjbxV_x1aCemM5O24uh1mxcnRM7UAROcsSo9lzdnnFyVW7LX_T34WFMx9qRbRGd4qenlQ3pja1mwQu0cjbp-AssWmg8)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNp1kb1uwzAMhF-F0JQCzgtoCFAgHdMW6KqFsS6yWptSZTlAEeTdy7Ty0p_tQH1HHcmL6ZOHsWbG-wLpsY8cCk9Onkt6RV_pwMIBZbvbtYqlvoArNiHxOHd0XHxA7ciD_RgFd04eUwWVGIZK6UQ_OlnKBZkLiMWrTjnNqmlQnkacMd6KN8dfIfb3T3Y1bdqz_njAdESZtyvBWZkzNt8kj79CNYP2QplipTlDfJTwLzdGxeCppjbxV_x1aCemM5O24uh1mxcnRM7UAROcsSo9lzdnnFyVW7LX_T34WFMx9qRbRGd4qenlQ3pja1mwQu0cjbp-AssWmg8)
