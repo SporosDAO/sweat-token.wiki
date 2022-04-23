@@ -19,4 +19,5 @@ There are several reasons for using NFT to uniquely record on chain the service 
 3. It provides valuable accountability data about spending of DAO tokens. This data is useful for DAO-wide governance and accountability but it can also be useful for legal reference and tax related bookkeeping.
 
 
-Note: `Contract` to hire a contributor can be an extension of [LexLocker](https://github.com/lexDAO/LexLockerV2)
+Note: `Contract` to hire a contributor can be based on [LexLocker](https://github.com/lexDAO/LexLockerV2) and [LexArbitration](https://github.com/lexDAO/Arbitration) for dispute resolution.
+
