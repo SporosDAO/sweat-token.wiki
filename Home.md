@@ -29,3 +29,7 @@ There is a long term risk in founders delaying the rules of conversion from Swea
 In some cases founders may choose to decentralize their project early on and come up with governance rules that progressively issue governance tokens to contributors based on the current value of their contributions as the project is being built. In other cases founders may choose to delay the process until product market fit is established and governance tokens are distributed retroactively via air-drops based on metrics related to user growth impact (an example for this option is the [ENS airdrop](https://www.one37pm.com/nft/finance/ens-airdrop-is-here-why-its-important-how-to-claim)). 
 
 Whichever way founders choose to transition from Sweat Tokens to governance tokens, there will be a permanent public record of contributors participation. Over time the relationship between successful project tokens and their early contributors will become a basis for measuring founders and investors on their fairness in rewarding contributors. This on-chain reputation system will influence contributors’ choices going forward.
+
+## Shaping the contracts workflows
+
+In the [Budgeting and Contributor Rewards workflows](https://github.com/SporosDAO/sweat-token/wiki/Budgeting-and-Contributor-Rewards-workflows) we started defining how the inner smart contracts should interact to enable a seamless experience to founders and contributors. 
