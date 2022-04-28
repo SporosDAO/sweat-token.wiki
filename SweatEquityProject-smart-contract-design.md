@@ -45,3 +45,7 @@ This seems to accomplish what we need:
 14. Provides traceable and immutable public record for exchange of services and IP for equity.
 15. Enables early stage governance decentralization based on merits (instant sweat equity voting power).
 
+Class diagram proposal for `SweatEquityProject` follows:
+
+[![](https://mermaid.ink/img/pako:eNp9kc1KQzEQhV8lzEqhfYG7cGUXRQWhgptspsnYjubnmkyQUu-7N-29oRVaZ5GEM9-cE5I9mGgJOjAOc35k3CT0Oqhayyd0_L5lIcdZXjDghpKaz38f1GuKn2SaNuLjerJp_br1MaNT-7F5rL-jqr_idKzcU7DP7FnOmiW0jgONytBkHS6jVz-EsvguLLsp6iI8l3V1fEu8LkLtdnf3Z8BgMOT-ARI5wkw3iEEHmIGn5JFtfdRTtAbZkicNXT1aTF8adBgqV3qLQgvLEhN0H-gyzQCLxNUuGOgkFWrQ9DETNRwA6a-QTg)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNp9kc1KQzEQhV8lzEqhfYG7cGUXRQWhgptspsnYjubnmkyQUu-7N-29oRVaZ5GEM9-cE5I9mGgJOjAOc35k3CT0Oqhayyd0_L5lIcdZXjDghpKaz38f1GuKn2SaNuLjerJp_br1MaNT-7F5rL-jqr_idKzcU7DP7FnOmiW0jgONytBkHS6jVz-EsvguLLsp6iI8l3V1fEu8LkLtdnf3Z8BgMOT-ARI5wkw3iEEHmIGn5JFtfdRTtAbZkicNXT1aTF8adBgqV3qLQgvLEhN0H-gyzQCLxNUuGOgkFWrQ9DETNRwA6a-QTg)
+
