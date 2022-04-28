@@ -9,7 +9,7 @@ For background [here is a discord discussion](https://discord.com/channels/92339
 
 
 Properties reusable from CrowdSale are:
-1. Timboxing of the project.
+1. Timeboxing of the project.
 2. Setting limit of DAO tokens that can be minted during the project.
 3. Delegating management to a WhiteListManager for people who can participate.
 
