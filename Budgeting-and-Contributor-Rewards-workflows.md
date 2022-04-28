@@ -1,5 +1,5 @@
 
-This page documents the on-chain budgeting and rewards flows between DAOs, voting members and contributors.
+This page documents the on-chain budgeting and rewards flows between DAO voting members, project managers and contributors.
 
 The design suggested below aims to complement the [Sweat Token UX workflows](https://www.figma.com/file/Vni2fcQsaM0tS390Yd1tTa/SweatToken?node-id=0%3A1).
 
