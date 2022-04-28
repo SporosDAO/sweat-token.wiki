@@ -1,5 +1,5 @@
 
-`SweatEquityProject` is a smart contract extension for KaliDAO that allows DAO members to delegate project management powers to a an on-chain address owner (e.g. wallet/person or multisig/committee). A typical interaction with `SweatEquityProject` is described [here](https://github.com/SporosDAO/sweat-token/wiki/Budgeting-and-Contributor-Rewards-workflows).
+`SweatEquityProject` is a smart contract extension for KaliDAO that allows DAO members to delegate project management powers to a an on-chain address owner (e.g. wallet/person or multisig/committee). Typical interactions with `SweatEquityProject` are described in [Budgeting and Contributor Rewards workflows](https://github.com/SporosDAO/sweat-token/wiki/Budgeting-and-Contributor-Rewards-workflows).
 
 `SweatEquityProject` derives properties from two other [KaliDAO](https://github.com/lexDAO/Kali) extensions: 
 [`CrowdSale`](https://github.com/lexDAO/Kali/tree/main/contracts/extensions/crowdsale) and 
