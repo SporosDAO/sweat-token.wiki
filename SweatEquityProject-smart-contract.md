@@ -14,24 +14,34 @@ Properties reusable from CrowdSale are:
 3. Delegating management to a WhiteListManager for people who can participate.
 
 Properties reusable from Tribute:
-4. Allow people to submit an NFT in exchange for DAO tokens
+4. Allow contributors to submit NFT ownership in exchange for DAO sweat tokens.
+  - Transfer of the NFT will signify transfer of ownership of the underlying IP and materials associated with the contribution.
+  - The NFT will have metadata about the essence of the work and IP rights such as: 
+    - contributor blockchain address
+    - skillset hash tags
+    - reference hash to on-chain copy of [Contributor License Agreement](https://en.wikipedia.org/wiki/Contributor_License_Agreement) (CLA)
+    - reference hash to on-chain [Developer Certificate of Origin](https://en.wikipedia.org/wiki/Developer_Certificate_of_Origin) (DCO)
 
-
-The way that the SweatEquityProject contract could work:
+`SweatEquityProject` contract could work as follows:
 5. Extend WhiteListManager to ProjectManager. 
   - It will specify the person (wallet address or multisig) elected by the DAO to manage the SweatEquityProject.
 6. Only whitelisted accounts (presumably contributors who the project manager invited to the project) can submit an NFT with proof-of-contribution.
-7. Tributes from contributors will be gated by the project manager. Before a tribute is executed, it will require a project manager's approval. 
+7. Tributes initiated by contributors will be gated by the project manager. Before a tribute is executed, it will require a project manager's approval. 
   - For this we could potentially use EIP 4494 (permit for NFTs) to allow contributors to submit request and have project managers approve the swap with DAO tokens.
-  - Related thread with dework on their proof-of-work NFTs: 
+  - The tribute transaction will have a reference to the on-chain hash of the legal sweat equity agreement (e.g. [Profit Interest grant](https://www.dlapiperaccelerate.com/knowledge/2017/profits-interest-grants.html)).
+  - Executing the tribute with signatures from the contributor and the project manager (as a delegate of the DAO) will constitute a legal transfer of services and IP in exchange for DAO(LLC) equity.
+  - Note: here is a link to related thread with dework on their proof-of-work NFTs: 
 https://discord.com/channels/918603668935311391/967206406426075187/967419120083673118
-8. For gas and effort optimization, a project manager can review and approve/reject a batch of offered tributes on a weekly basis.
+8. For gas and effort optimization, a project manager may review and approve/reject a batch of offered tributes on a weekly basis.
+
 
 This seems to accomplish what we need:
+
 9. DAO token remains non-transferable.
 10. Decision for project management is delegated to one account or multisig.
 11. The project manager does not take custody of DAO tokens at any time during the project. Reducing income tax liability.
-12. It gives us on-chain accounting for usage of DAO tokens for work performed
-13. Enables early stage governance decentralization based on merits (instant sweat equity voting power).
+12. It gives us on-chain accounting for usage of DAO tokens for work performed.
+13. Provides traceable and immutable public record for the transfer of IP and materials from contributor to DAO(LLC).
+14. Provides traceable and immutable public record for exchange of services and IP for equity.
+15. Enables early stage governance decentralization based on merits (instant sweat equity voting power).
 
-Please let me know if this seems reasonable or crazy
