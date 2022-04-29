@@ -19,7 +19,7 @@ There are several reasons for using NFT to uniquely record on chain the service 
 3. It provides valuable accountability data about spending of DAO tokens. This data is useful for DAO-wide governance and accountability but it can also be useful for legal reference and tax related bookkeeping.
 
 
-Note: `Project` is of type [`SweatEquityProject`](https://github.com/SporosDAO/sweat-token/wiki/SweatEquityProject-smart-contract).
+Note: `Project` is of type [`SweatEquityProject`](https://github.com/SporosDAO/sweat-token/wiki/SweatEquityProject-smart-contract-design).
 
 Note: `Contract` to hire a contributor can be based on [LexLocker](https://github.com/lexDAO/LexLockerV2) and use [LexArbitration](https://github.com/lexDAO/Arbitration) for dispute resolution.
 
