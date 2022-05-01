@@ -14,6 +14,7 @@ Properties reusable from CrowdSale are:
 3. Delegating management to a WhiteListManager for people who can participate.
 
 Properties reusable from Tribute:
+
 4. Allow contributors to submit NFT ownership in exchange for DAO sweat tokens.
   - Transfer of the NFT will signify transfer of ownership of the underlying IP and materials associated with the contribution.
   - The NFT will have metadata about the essence of the work and IP rights such as: 
@@ -23,6 +24,7 @@ Properties reusable from Tribute:
     - reference hash to on-chain [Developer Certificate of Origin](https://en.wikipedia.org/wiki/Developer_Certificate_of_Origin) (DCO)
 
 `SweatEquityProject` contract could work as follows:
+
 5. Extend WhiteListManager to ProjectManager. 
   - It will specify the person (wallet address or multisig) elected by the DAO to manage the SweatEquityProject.
 6. Only whitelisted accounts (presumably contributors who the project manager invited to the project) can submit an NFT with proof-of-contribution.
