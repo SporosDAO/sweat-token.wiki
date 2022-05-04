@@ -30,7 +30,7 @@ Properties reusable from Tribute:
 6. Only whitelisted accounts (presumably contributors who the project manager invited to the project) can submit an NFT with proof-of-contribution.
 7. Tributes initiated by contributors will be gated by the project manager. Before a tribute is executed, it will require a project manager's approval. 
   - For this we could potentially use EIP 4494 (permit for NFTs) to allow contributors to submit request and have project managers approve the swap with DAO tokens.
-  - The tribute transaction will have a reference to the on-chain hash of the legal sweat equity agreement (e.g. [Profit Interest grant](https://www.dlapiperaccelerate.com/knowledge/2017/profits-interest-grants.html)).
+  - The tribute transaction will have a reference to the on-chain hash of the legal sweat equity agreement (e.g. [Profit Interest grant or a Warrant](https://www.dlapiperaccelerate.com/knowledge/2017/profits-interest-grants.html)).
   - Executing the tribute with signatures from the contributor and the project manager (as a delegate of the DAO) will constitute a legal transfer of services and IP in exchange for DAO(LLC) equity.
   - Note: here is a link to related thread with dework on their proof-of-work NFTs: 
 https://discord.com/channels/918603668935311391/967206406426075187/967419120083673118
