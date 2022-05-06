@@ -8,15 +8,7 @@ Web3 is an emerging field of legal research and lobbying. Government regulators 
 - [LeXpunK Legal Defense Protocol](https://github.com/LeXpunK-Army/LeXpunK_DAO_Defense_Protocol/blob/main/Operator's%20Manual%20-%20LeXpunK%20Legal%20Defense%20Protocol.pdf)
 - [The Taxation of Decentralized Finance](https://www.friedfrank.com/siteFiles/Publications/Schwartz%20(02-07-2022).pdf)
 
-KaliDAO provides one possible solution to the legal entity aspect of _for-profit_ DAOs. [KaliDAO's Ricardian Series LLC](https://docs.kalidao.xyz/#kalico-ricardian-llc) approach enables new DAOs to be created with a click of a button by minting an NFT for a series LLC under the Ricardian Master LLC. Each NFT is attached to a new instance of the [KaliDAO](https://github.com/kalidao/kali-contracts/blob/main/contracts/KaliDAO.sol) smart contract which provides a number of benefits and flexibilities for web3 builders to get started. These include:
-
-- tokenized votes as ERC-20 assets, which can be transferable or non-transferable
-- delegateable votes to representatives
-- customizable governance settings, such as voting periods and approval thresholds
-- quorum, supermajority threshold settings, which can be assigned to proposal types
-- gas-less metaTX support for voting and token transfers
-- extension support, including fundraising by token sale or 'tribute', whitelisting, and 'ragequit'
-- treasury support, including ETH, ERC-20, NFT and ERC-1155
+KaliDAO provides one possible solution to the legal entity aspect of _for-profit_ DAOs. [KaliDAO's Ricardian Series LLC](https://docs.kalidao.xyz/#kalico-ricardian-llc) approach enables new DAOs to be created with a click of a button by minting an NFT for a series LLC under the Ricardian Master LLC. Each NFT is attached to a new instance of the [KaliDAO](https://github.com/kalidao/kali-contracts/blob/main/contracts/KaliDAO.sol) smart contract which provides a number of benefits and [features](https://docs.kalidao.xyz/#features)for web3 builders to get started.
 
 SporosDAO builds on the KaliDAO foundation and tries to address the other two regulatory aspects: securities and tax compliance. SporosDAO is mainly focused on web3 devcos in a very early bootstrapping stage, when founders and several contributors get together to solve a problem that they are passionate about.
 
