@@ -16,4 +16,22 @@ The following diagram illustrates the high level architecture of the SporosDAO s
 
 [![](https://mermaid.ink/img/pako:eNptU11r2zAU_SsXwcCFZmZ7DGNgkg7KAilNt5e5D4p0bYvow8jXWUzd_z5Jtru2Wx7ClXTOued--IkJJ5GtWaXdb9FwT_CwLS2E37bY_9rieeNiBLvdBiq-rvjq2Cstla3hEVarFezvsn2LnlO8KmqPaNDSjO2Ed1rD1YtionxzvZXosyXoIAfpLheUYNAc48VMN0rjTN7fBe5XGLeoseaEHZxdyjnCd65VFv9igoOJRWycJc_F4iMWubgQWolT4kDjsYKSNURtt87zWlHTHz8KZ3KNlyCWR1TJAmRRX3RL9tbVThlFwbaSvVDcDyB7GsalwAmbuOrYk_PZq3i2SM7p7gq-JLnpDeEMtTsDuRPabqrzH6kpf-gFvgbIom2zGyvhR4c-neY0xh1jTydWy4c4rDfSqTHp9fOnDyCcb4H4ZXzgl5-815SFAFI0C2onTlfvqLe26z23ArOXaEZXyi8DnXuTCIUQ4UTc0vT29zxZCQ5Cb3UY93h7f0geip4a5xUNebj5j-QY10SPBYUeWRwmwFLF5PL-8L5kia12wxj7VdrSsmtm0BuuZPhCniK4ZNSEBS_ZOoQSqygWd-E5QPtWhr28kSpkZKFY3eE142FGh8EKtibf4wLaKl57bmbU8x_fcCqZ)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNptU11r2zAU_SsXwcCFZmZ7DGNgkg7KAilNt5e5D4p0bYvow8jXWUzd_z5Jtru2Wx7ClXTOued--IkJJ5GtWaXdb9FwT_CwLS2E37bY_9rieeNiBLvdBiq-rvjq2Cstla3hEVarFezvsn2LnlO8KmqPaNDSjO2Ed1rD1YtionxzvZXosyXoIAfpLheUYNAc48VMN0rjTN7fBe5XGLeoseaEHZxdyjnCd65VFv9igoOJRWycJc_F4iMWubgQWolT4kDjsYKSNURtt87zWlHTHz8KZ3KNlyCWR1TJAmRRX3RL9tbVThlFwbaSvVDcDyB7GsalwAmbuOrYk_PZq3i2SM7p7gq-JLnpDeEMtTsDuRPabqrzH6kpf-gFvgbIom2zGyvhR4c-neY0xh1jTydWy4c4rDfSqTHp9fOnDyCcb4H4ZXzgl5-815SFAFI0C2onTlfvqLe26z23ArOXaEZXyi8DnXuTCIUQ4UTc0vT29zxZCQ5Cb3UY93h7f0geip4a5xUNebj5j-QY10SPBYUeWRwmwFLF5PL-8L5kia12wxj7VdrSsmtm0BuuZPhCniK4ZNSEBS_ZOoQSqygWd-E5QPtWhr28kSpkZKFY3eE142FGh8EKtibf4wLaKl57bmbU8x_fcCqZ)
 
+# Operating Agreement
+
+The SporosDAO LLC Operating Agreement is consistent with the KaliCo Ricardian LLC [Master LLC Operating Agreement](https://gateway.pinata.cloud/ipfs/QmUDZw3ALFXcbHvUseyjLeq8AbXDrQwfrwCdgL6XngiNnt) and modifies the initial Series LLC Operating Agreement [Schedule C of KaliCo Ricardian LLC Company Agreement]. The updated SporosDAO Series LLC Operating Agreement addresses the following key provisions:
+- Identifies / doxxes the initial founding members of the SporosDAO LLC.
+  + These members will be responsible for:
+    + Obtaining Tax ID (EIN) on behalf of the LLC.
+    + Filing Form 8832 to elect c-corp tax treatment for the LLC in order to simplify tax filing. 21% flat corporate tax on behalf of the company. No K-1s for individual members with pass through tax obligations from the LLC that they'd have to personally carry without 8832 election.
+    + If necessary, establish a bank account on behalf of the LLC linked to the DAO on-chain treasury.
+- Clarifies that there are no other members with any interest in the SporosDAO LLC.
+- Irrevocably delegates voting on behalf of all SporosDAO LLC members to [its KaliDAO smart contract](https://app.kalidao.xyz/daos/0x28FEac06Dc72188b385478b507f7c7a39a7026d5#) with Ethereum mainnet address [`0x28FEac06Dc72188b385478b507f7c7a39a7026d5`](https://etherscan.io/address/0x28FEac06Dc72188b385478b507f7c7a39a7026d5).
+  + This clause protects DAO token holders from concentrated decision power of LLC members.
+- Limits fiduciary duties and managerial responsibilities of SporosDAO LLC members.
+  + This protects doxxed members from being liable for decisions that the DAO executes via on-chain vote against doxxed member's interests.
+  + Since all voting is irrevocably delegated to the smart contract, doxxed LLC members have very limited ability to act on behalf of the LLC without an approval vote from smart contract token holders.
+  + doxxed members can be expected to interact with accountants to file taxes on behalf of the LLC.
+  + doxxed members can also be expected to interact with attorneys on matters concerning the LLC interests.
+  + There may not be any other responsibilities that doxxed LLC members are authorized and expected to perform on behalf of the LLC.
+
 
