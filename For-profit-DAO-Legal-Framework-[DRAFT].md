@@ -79,7 +79,7 @@ they can digitally sign and execute a Contributor Agreement with the DAO, which 
 - ability to participate in future upside via Equity Collective Warrant terms without triggering complex personal tax events that usually arise from using profit interest grants (for LLCs), stock grants (c-corp) or vesting option grants (c-corp).
 - ability to keep track of their participation in the Equity Collective pool shared on-chain transparently between all DAO contributors.
 
-_Note_: Because of the form of the warrant agreement, contributors do not become LLC members nor shareholders, which reduces the events that can trigger doxxing. In the meanwhile they can still guide the DAO via their smart contract votes.
+_Note_: Because of the form of the warrant agreement, contributors do not become LLC members nor c-corp shareholders, which reduces the events that can trigger doxxing. In the meanwhile they can still guide the DAO via their smart contract votes.
 
 Respectively the signed Contributor Agreement provides the DAO with:
 - Intellectual Property rights for the tribute
