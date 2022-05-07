@@ -14,7 +14,7 @@ SporosDAO builds on the KaliDAO foundation and tries to address the other two re
 
 The following diagram illustrates the high level architecture of the SporosDAO stack.
 
-[![](https://mermaid.ink/img/pako:eNptU11r2zAU_SsXwcCFZmZ7DGNgkg7KAilNt5e5D4p0bYvow8jXWUzd_z5Jtru2Wx7ClXTOued--IkJJ5GtWaXdb9FwT_CwLS2E37bY_9rieeNiBLvdBiq-rvjq2Cstla3hEVarFezvsn2LnlO8KmqPaNDSjO2Ed1rD1YtionxzvZXosyXoIAfpLheUYNAc48VMN0rjTN7fBe5XGLeoseaEHZxdyjnCd65VFv9igoOJRWycJc_F4iMWubgQWolT4kDjsYKSNURtt87zWlHTHz8KZ3KNlyCWR1TJAmRRX3RL9tbVThlFwbaSvVDcDyB7GsalwAmbuOrYk_PZq3i2SM7p7gq-JLnpDeEMtTsDuRPabqrzH6kpf-gFvgbIom2zGyvhR4c-neY0xh1jTydWy4c4rDfSqTHp9fOnDyCcb4H4ZXzgl5-815SFAFI0C2onTlfvqLe26z23ArOXaEZXyi8DnXuTCIUQ4UTc0vT29zxZCQ5Cb3UY93h7f0geip4a5xUNebj5j-QY10SPBYUeWRwmwFLF5PL-8L5kia12wxj7VdrSsmtm0BuuZPhCniK4ZNSEBS_ZOoQSqygWd-E5QPtWhr28kSpkZKFY3eE142FGh8EKtibf4wLaKl57bmbU8x_fcCqZ)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNptU11r2zAU_SsXwcCFZmZ7DGNgkg7KAilNt5e5D4p0bYvow8jXWUzd_z5Jtru2Wx7ClXTOued--IkJJ5GtWaXdb9FwT_CwLS2E37bY_9rieeNiBLvdBiq-rvjq2Cstla3hEVarFezvsn2LnlO8KmqPaNDSjO2Ed1rD1YtionxzvZXosyXoIAfpLheUYNAc48VMN0rjTN7fBe5XGLeoseaEHZxdyjnCd65VFv9igoOJRWycJc_F4iMWubgQWolT4kDjsYKSNURtt87zWlHTHz8KZ3KNlyCWR1TJAmRRX3RL9tbVThlFwbaSvVDcDyB7GsalwAmbuOrYk_PZq3i2SM7p7gq-JLnpDeEMtTsDuRPabqrzH6kpf-gFvgbIom2zGyvhR4c-neY0xh1jTydWy4c4rDfSqTHp9fOnDyCcb4H4ZXzgl5-815SFAFI0C2onTlfvqLe26z23ArOXaEZXyi8DnXuTCIUQ4UTc0vT29zxZCQ5Cb3UY93h7f0geip4a5xUNebj5j-QY10SPBYUeWRwmwFLF5PL-8L5kia12wxj7VdrSsmtm0BuuZPhCniK4ZNSEBS_ZOoQSqygWd-E5QPtWhr28kSpkZKFY3eE142FGh8EKtibf4wLaKl57bmbU8x_fcCqZ)
+[![](https://mermaid.ink/img/pako:eNptU11r2zAU_SsXwcBhzcz2GMbAxB2UBVKabi9zHxTp2haRJSPLaUzd_74r2e7abnkIV9I555774ScmrES2YaW2j6LmzsN9XhigX57tf-d43toQwW63hZJvSr4-9kpLZSp4gPV6DfvbZN-i4z5cZZVDbND4GdsJZ7WG1YtipHy3vZHokiXoIAVpLxeU0GBzDBczvVEaZ_L-lrjfYMxRY8U9dnC2MecIP7hWSfgLCQ5NKGJrjXdcLD5CkYsLoZU4RQ7UDksoWO19223StFK-7o-fhG1SjRcSSwOqYARZ1Bfdgr11tVON8mRbyV4o7gaQvR_GpcAJG7nq2HvrklfxbNFbq7sVfI1y0xvCuYNH7hynhn6Eyp7B2xOabir5H9XJCrUFXwNk1rbJtZHws0MXT3PGxh5DeydWy4cwtzfSsUfx9cvnDyCsa8Hzy3jPL794r31CAcRoFtRWnFbvqDem68m_wOQlmtGlcsts5zZFQiYEnTyVPL39PU9WyAG1WdPkx5u7Q_SQ9b62TvkhpZv_SI5hY_SYeeqRwWECLFVMLu8O70uW2Go7jKFfhSkMu2INuoYrSR_LUwAXzNe06wXbUCixDGJhLZ4J2reSVvRaKsrIqFjd4RXjNKPDYATbeNfjAsoVrxxvZtTzHzGSLnY)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNptU11r2zAU_SsXwcBhzcz2GMbAxB2UBVKabi9zHxTp2haRJSPLaUzd_74r2e7abnkIV9I555774ScmrES2YaW2j6LmzsN9XhigX57tf-d43toQwW63hZJvSr4-9kpLZSp4gPV6DfvbZN-i4z5cZZVDbND4GdsJZ7WG1YtipHy3vZHokiXoIAVpLxeU0GBzDBczvVEaZ_L-lrjfYMxRY8U9dnC2MecIP7hWSfgLCQ5NKGJrjXdcLD5CkYsLoZU4RQ7UDksoWO19223StFK-7o-fhG1SjRcSSwOqYARZ1Bfdgr11tVON8mRbyV4o7gaQvR_GpcAJG7nq2HvrklfxbNFbq7sVfI1y0xvCuYNH7hynhn6Eyp7B2xOabir5H9XJCrUFXwNk1rbJtZHws0MXT3PGxh5DeydWy4cwtzfSsUfx9cvnDyCsa8Hzy3jPL794r31CAcRoFtRWnFbvqDem68m_wOQlmtGlcsts5zZFQiYEnTyVPL39PU9WyAG1WdPkx5u7Q_SQ9b62TvkhpZv_SI5hY_SYeeqRwWECLFVMLu8O70uW2Go7jKFfhSkMu2INuoYrSR_LUwAXzNe06wXbUCixDGJhLZ4J2reSVvRaKsrIqFjd4RXjNKPDYATbeNfjAsoVrxxvZtTzHzGSLnY)
 
 # Modified LLC Operating Agreement
 
@@ -30,15 +30,17 @@ The SporosDAO LLC Operating Agreement will be consistent with the KaliCo Ricardi
 - Limits fiduciary duties and managerial responsibilities of SporosDAO LLC members.
   + This protects doxxed members from being liable for decisions that the DAO executes via on-chain vote against doxxed member's interests.
   + Since all voting is irrevocably delegated to the smart contract, doxxed LLC members have very limited ability to act on behalf of the LLC without an approval vote from smart contract token holders.
-  + doxxed members can be expected to interact with accountants to file taxes on behalf of the LLC.
-  + doxxed members can also be expected to interact with attorneys on matters concerning the LLC interests.
+  + doxxed members can be expected to:
+    + interact with accountants to file taxes on behalf of the LLC.
+    + interact with attorneys on matters concerning the LLC interests.
+    + interact with off-chain business insurance companies if on-chain are not available.
   + There may not be any other responsibilities that doxxed LLC members are authorized and expected to perform on behalf of the LLC.
 
 # Automated Tax Vault
 
 Having a predictable 21% corporate tax target, the DAO can implement an automated tax withholding contract that continuously tops up a Tax Vault which will be only unlocked by LLC authorized accountants (or doxxed members) to initiate bank payment to Tax Authorities (IRS).
 
-[This a16z paper](https://a16z.com/wp-content/uploads/2021/10/DAO-Legal-Framework-Jennings-Kerr10.19.21-Final.pdf) suggest one possible way to implement this (page 23):
+[This a16z paper](https://a16z.com/wp-content/uploads/2021/10/DAO-Legal-Framework-Jennings-Kerr10.19.21-Final.pdf) suggest one possible way to implement this (page 23) for UNA entities, but similar logic should apply to LLCs:
 
 > __Potentially Automated Tax Calculation__:
 > The calculation of tax could be written into the smart contracts at a 21% rate calculated on any disposition
@@ -55,4 +57,31 @@ would dictate that the overages be returned to the treasury.
 income tax not being paid previously, but where a clear taxpayer or obligation to pay income tax had yet
 to be definitively established. As the proposed entity structures results in dominion and control of the
 treasury assets, they establish a clearly identifiable and appropriate taxpayer for income tax purposes. 
+
+## Contributor Agreements
+
+To reduce tax and securities compliance filing in the early stages of DAOs before professional equity investment and liquidity for contributors, we are exploring the use of warrants (vs Profit Interest for LLC membership or Capital Interest for c-corp shareholders).
+
+The idea for warrants is derived from a combination of concepts previously used successfully by reputable organizations such as Founder Institute. The following established agreements can be the basis for a new consolidated SporosDAO Contributor Agreement:
+- Founder Institute Equity Collective Warrant
+- Founder Institute Advisor Agreement
+- Founder Institute Mentor Agreement
+- YC SAFE (based on FI Warrant)
+
+When a new SporosDAO contributor wants to exchange (make a tribute) to the DAO in the form of:
+- professional services (e.g. influencer campaign)
+- intellectual property (e.g. logo design, original software code)
+- capital (e.g. angel investments)
+
+they can digitally sign and execute a Contributor Agreement with the DAO, which provides them with:
+- governance voting tokens proportionate to the negotiated value of their tribute
+- ability to use their voting tokens to steer the direction of the DAO as a whole
+- ability to participate in future upside via Equity Collective Warrant terms without triggering complex personal tax events that usually arise from using profit interest grants (for LLCs), stock grants (c-corp) or vesting option grants (c-corp).
+- ability to keep track of their participation in the Equity Collective pool shared on-chain transparently between all DAO contributors.
+
+Respectively the signed Contributor Agreement provides the DAO with:
+- Intellectual Property rights for the tribute
+- Developer Certificate of Origin
+- Licensing Agreement for the software code or other digital assets
+- On-chain record of account linking the newly minted tokens to the tribute
 
