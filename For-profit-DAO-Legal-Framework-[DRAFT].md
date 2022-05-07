@@ -3,7 +3,9 @@ __Note__: This document does not provide any legal or financial advise. It is on
 
 There are 3 main regulatory aspects to consider when creating a DAO: legal entity, securities compliance and tax compliance.
 
-Web3 is an emerging field of legal research and lobbying. Government regulators in the US have not yet introduced clear guidelines and legislature that fit the egalitarian nature of DAOs. Still there are several best practices that are becoming popular and allow DAOs to be in a much better position than they would be without any proactive effort for legal protection, securities and tax compliance. The following reports provide a good introduction to this subject as of May 2022:
+Web3 is an emerging field of legal research and lobbying. Government regulators in the US have not yet introduced clear guidelines and legislature that fit the egalitarian nature of DAOs. That makes web3 builders feel like they are [walking through a minefield](https://twitter.com/CryptoTaxGuyETH/status/1522400573651312641?s=20&t=_bUNUQpkQUB5zmoUTQT4FQ). 
+
+Still there are several best practices that are becoming popular and allow DAOs to be in a much better position than they would be without any proactive effort for legal protection, securities and tax compliance. The following reports provide a good introduction to this subject as of May 2022:
 - [a16z DAO Legal Framework](https://a16z.com/wp-content/uploads/2021/10/DAO-Legal-Framework-Jennings-Kerr10.19.21-Final.pdf)
 - [LeXpunK Legal Defense Protocol](https://github.com/LeXpunK-Army/LeXpunK_DAO_Defense_Protocol/blob/main/Operator's%20Manual%20-%20LeXpunK%20Legal%20Defense%20Protocol.pdf)
 - [The Taxation of Decentralized Finance](https://www.friedfrank.com/siteFiles/Publications/Schwartz%20(02-07-2022).pdf)
