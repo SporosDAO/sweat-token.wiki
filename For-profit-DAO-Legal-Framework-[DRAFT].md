@@ -25,7 +25,7 @@ The SporosDAO LLC Operating Agreement will be consistent with the KaliCo Ricardi
     + Filing Form 8832 to elect c-corp tax treatment for the LLC in order to simplify tax filing. 21% flat corporate tax on behalf of the company. No K-1s for individual members with pass through tax obligations from the LLC that they'd have to personally carry without 8832 election.
     + If necessary, establish a bank account on behalf of the LLC linked to the DAO on-chain treasury.
 - Clarifies that there are no other members with any interest in the SporosDAO LLC.
-- Irrevocably delegates voting on behalf of all SporosDAO LLC members to [its KaliDAO smart contract](https://app.kalidao.xyz/daos/0x28FEac06Dc72188b385478b507f7c7a39a7026d5#) with Ethereum mainnet address [`0x28FEac06Dc72188b385478b507f7c7a39a7026d5`](https://etherscan.io/address/0x28FEac06Dc72188b385478b507f7c7a39a7026d5).
+- Irrevocably delegates voting on behalf of all SporosDAO LLC members to [its KaliDAO smart contract](https://app.kalidao.xyz/daos/0x28FEac06Dc72188b385478b507f7c7a39a7026d5#) with Arbitrum One (Ethereum secured Level 2 chain) mainnet address [`0x28FEac06Dc72188b385478b507f7c7a39a7026d5`](https://arbiscan.io/address/0x28FEac06Dc72188b385478b507f7c7a39a7026d5).
   + This clause protects DAO token holders from concentrated decision power of LLC members.
 - Limits fiduciary duties and managerial responsibilities of SporosDAO LLC members.
   + This protects doxxed members from being liable for decisions that the DAO executes via on-chain vote against doxxed member's interests.
@@ -34,4 +34,7 @@ The SporosDAO LLC Operating Agreement will be consistent with the KaliCo Ricardi
   + doxxed members can also be expected to interact with attorneys on matters concerning the LLC interests.
   + There may not be any other responsibilities that doxxed LLC members are authorized and expected to perform on behalf of the LLC.
 
+# Automated Tax Vault
+
+Having a predictable 21% corporate tax target, the DAO can implement an automated tax withholding contract that continuously tops up a Tax Vault which will be only unlocked by LLC authorized accountants (or doxxed members) to initiate bank payment to Tax Authorities (IRS).
 
