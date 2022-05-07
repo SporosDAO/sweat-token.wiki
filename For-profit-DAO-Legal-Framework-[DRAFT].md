@@ -12,9 +12,9 @@ Still there are several best practices that are becoming popular and allow DAOs 
 
 KaliDAO provides one possible solution to the legal entity aspect of DAOs. [KaliDAO's Ricardian Series LLC](https://docs.kalidao.xyz/#kalico-ricardian-llc) approach enables new _for-profit_ DAOs to be created with a click of a button by minting an NFT for a series LLC under the Ricardian Master LLC. Each NFT is attached to a new instance of the [KaliDAO](https://github.com/kalidao/kali-contracts/blob/main/contracts/KaliDAO.sol) smart contract which provides a number of benefits and [features](https://docs.kalidao.xyz/#features) for web3 builders to get started.
 
-SporosDAO builds on the KaliDAO foundation and tries to address the other two regulatory aspects: securities and tax compliance. SporosDAO is mainly focused on web3 devcos (SaaS products) in a very early bootstrapping stage, when founders and several contributors get together to solve a problem that they are passionate about. This is the stage before VC fundraising. This is also the stage (first 12 months) when 90% of startups quit.
+[SporosDAO](https://www.sporosdao.xyz/) builds on the KaliDAO foundation and tries to address the other two regulatory aspects: securities and tax compliance. SporosDAO is mainly focused on web3 devcos (SaaS products) in a very early bootstrapping stage, when founders and several contributors get together to solve a problem that they are passionate about. This is the stage before VC fundraising. This is also the stage (first 12 months) when 90% of startups quit.
 
-Can we do better than 10% survival rate if we combine what we've learned from the open source software community with a better incentive design?
+Can we do better than 10% survival rate if we combine what we've learned from the open source software community with a better incentive design? You can read more about our Equity Collective hypothesis [here](https://www.notion.so/Equity-Collective-c9a612d1121349538b763e5a6f01e3a4).
 
 The following diagram illustrates the high level architecture of the SporosDAO stack.
 
