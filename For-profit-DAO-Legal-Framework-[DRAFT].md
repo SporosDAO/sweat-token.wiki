@@ -8,7 +8,7 @@ Web3 is an emerging field of legal research and lobbying. Government regulators 
 - [LeXpunK Legal Defense Protocol](https://github.com/LeXpunK-Army/LeXpunK_DAO_Defense_Protocol/blob/main/Operator's%20Manual%20-%20LeXpunK%20Legal%20Defense%20Protocol.pdf)
 - [The Taxation of Decentralized Finance](https://www.friedfrank.com/siteFiles/Publications/Schwartz%20(02-07-2022).pdf)
 
-KaliDAO provides one possible solution to the legal entity aspect of _for-profit_ DAOs. [KaliDAO's Ricardian Series LLC](https://docs.kalidao.xyz/#kalico-ricardian-llc) approach enables new DAOs to be created with a click of a button by minting an NFT for a series LLC under the Ricardian Master LLC. Each NFT is attached to a new instance of the [KaliDAO](https://github.com/kalidao/kali-contracts/blob/main/contracts/KaliDAO.sol) smart contract which provides a number of benefits and [features](https://docs.kalidao.xyz/#features)for web3 builders to get started.
+KaliDAO provides one possible solution to the legal entity aspect of _for-profit_ DAOs. [KaliDAO's Ricardian Series LLC](https://docs.kalidao.xyz/#kalico-ricardian-llc) approach enables new DAOs to be created with a click of a button by minting an NFT for a series LLC under the Ricardian Master LLC. Each NFT is attached to a new instance of the [KaliDAO](https://github.com/kalidao/kali-contracts/blob/main/contracts/KaliDAO.sol) smart contract which provides a number of benefits and [features](https://docs.kalidao.xyz/#features) for web3 builders to get started.
 
 SporosDAO builds on the KaliDAO foundation and tries to address the other two regulatory aspects: securities and tax compliance. SporosDAO is mainly focused on web3 devcos in a very early bootstrapping stage, when founders and several contributors get together to solve a problem that they are passionate about.
 
@@ -35,6 +35,37 @@ The SporosDAO LLC Operating Agreement will be consistent with the KaliCo Ricardi
     + interact with attorneys on matters concerning the LLC interests.
     + interact with off-chain business insurance companies if on-chain are not available.
   + There may not be any other responsibilities that doxxed LLC members are authorized and expected to perform on behalf of the LLC.
+
+_Note_: doxxed members can be physical persons or legal entities (such as LLC or C-Corp). We can anticipate the emergence of specialized agencies that service for-profit DAOs in the role of doxxed members who help with tax, legal, insurance or banking matters that cannot be resolved entirely on-chain.
+
+_Note_: The language used in the [KaliCo Ricardian LLC Company Agreement](https://gateway.pinata.cloud/ipfs/QmUDZw3ALFXcbHvUseyjLeq8AbXDrQwfrwCdgL6XngiNnt) which limits fiduciary duties of the KaliCo LLC as a _Member_ of the Master LLC may be applicable in large parts to the doxxed members of SporosDAO. It has the intention of delegating all decisions to the individual Series LLCs members and hence rightfully limits the duties of the Master Member. The SporosDAO Operating Agreement can adopt similar language and defer voting power from the doxxed members to the entities who control the SporosDAO Series LLC smart contract.
+
+> __4.3 Performance of Duties.__
+
+> (a) Notwithstanding anything herein or in any Separate Series Operating
+Agreement to the contrary, the Member does not, shall not and will not owe any fiduciary
+duties of any kind whatsoever to the Master LLC, any Series, or to any of the members of any
+Series, by virtue of its role as the Member, including, but not limited to, the duties of due care
+and loyalty, whether such duties were established as of the date of this Agreement or any time
+hereafter, and whether established under common law, at equity or legislatively defined. It is
+the intention of the parties hereto that any such fiduciary duties be affirmatively eliminated as
+permitted by Delaware law and under the Act, and the Member hereby waives any rights with
+respect to such fiduciary duties.
+
+> (b) Notwithstanding any other provision of this Agreement, any Separate
+Series Operating Agreement or otherwise applicable provision of law or equity, whenever in
+this Agreement, the Member is permitted or required to make a decision (i) in its “sole
+discretion” or “discretion” or under a grant of similar authority or latitude, the Member shall
+be entitled to consider only such interests and factors as it desires, including its own interests,
+and shall, to the fullest extent permitted by applicable law, have no duty or obligation to give
+any consideration to any interest of or factors affecting the Master LLC, any Series or any of
+the members thereto, or (ii) in its “good faith” or under another expressed standard, the
+Member shall act under such express standard and shall not be subject to any other or
+different standards. Unless otherwise expressly stated, for purposes of this Section 4.3(b), the
+Member shall be deemed to be permitted or required to make all decisions hereunder in its
+sole discretion.
+
+
 
 # Automated Tax Vault
 
