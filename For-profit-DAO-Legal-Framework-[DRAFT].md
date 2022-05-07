@@ -38,3 +38,21 @@ The SporosDAO LLC Operating Agreement will be consistent with the KaliCo Ricardi
 
 Having a predictable 21% corporate tax target, the DAO can implement an automated tax withholding contract that continuously tops up a Tax Vault which will be only unlocked by LLC authorized accountants (or doxxed members) to initiate bank payment to Tax Authorities (IRS).
 
+[This a16z paper](https://a16z.com/wp-content/uploads/2021/10/DAO-Legal-Framework-Jennings-Kerr10.19.21-Final.pdf) suggest one possible way to implement this (page 23):
+
+> __Potentially Automated Tax Calculation__:
+> The calculation of tax could be written into the smart contracts at a 21% rate calculated on any disposition
+of treasury tokens (e.g., treasury diversification sales, token swaps with other DAO treasuries, a hard fork
+of the governance token or to deposit the funds in a wallet of 501(c)(4) entity associated with the DAO),
+which could be converted into stablecoins and deposited in the entity’s wallet for the purpose of paying
+taxes.
+> By writing the 21% rate into any treasury transaction that would result in the recognition of income tax,
+the DAO would not need to authorize specific proposals to elect to pay taxes, it would be automatic to
+any taxable event that gave rise to income tax obligations on the treasury tokens, including proposals
+enacted through governance. In the event the 21% withholding ended in a surplus, the terms of the entity
+would dictate that the overages be returned to the treasury.
+> In the proposed structures, the entity would be paying income tax in a situation where not only was
+income tax not being paid previously, but where a clear taxpayer or obligation to pay income tax had yet
+to be definitively established. As the proposed entity structures results in dominion and control of the
+treasury assets, they establish a clearly identifiable and appropriate taxpayer for income tax purposes. 
+
