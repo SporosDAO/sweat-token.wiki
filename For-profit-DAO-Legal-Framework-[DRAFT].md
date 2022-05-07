@@ -101,7 +101,7 @@ income tax not being paid previously, but where a clear taxpayer or obligation t
 to be definitively established. As the proposed entity structures results in dominion and control of the
 treasury assets, they establish a clearly identifiable and appropriate taxpayer for income tax purposes. 
 
-## Contributor Agreements
+# Contributor Agreement
 
 To reduce tax and securities compliance filing in the early stages of DAOs before professional equity investment and liquidity for contributors, we are exploring the use of warrants (vs Profit Interest for LLC membership or Capital Interest for c-corp shareholders).
 
