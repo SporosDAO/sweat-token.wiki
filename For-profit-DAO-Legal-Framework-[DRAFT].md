@@ -1,4 +1,4 @@
-__Note__: This document does not provide any legal or financial advise. It is only available for educational purposes.
+__Note__: _This document does not provide any legal or financial advise. It is only available for educational purposes._
 
 
 There are 3 main regulatory aspects to consider when creating a DAO: legal entity, securities compliance and tax compliance.
