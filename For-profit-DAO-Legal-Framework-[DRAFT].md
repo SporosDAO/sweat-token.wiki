@@ -37,7 +37,7 @@ ascribed in the Limited Liability Company Agreement of KaliCo Ricardian LLC (the
 “Master LLC Agreement”).
 
 - Irrevocably delegates voting on behalf of all SporosDAO LLC members to [its KaliDAO smart contract](https://app.kalidao.xyz/daos/0x28FEac06Dc72188b385478b507f7c7a39a7026d5#) with Arbitrum One (Ethereum secured Level 2 chain) mainnet address [`0x28FEac06Dc72188b385478b507f7c7a39a7026d5`](https://arbiscan.io/address/0x28FEac06Dc72188b385478b507f7c7a39a7026d5).
-  + This clause protects DAO token holders from concentrated decision power of LLC members.
+  + This clause will clarify and ensures that doxxed members do not retain any voting power and cannot make executive decisions without approval via DAO-wide vote.
 
 - Limits fiduciary duties and managerial responsibilities of SporosDAO LLC members.
   + This protects doxxed members from being liable for decisions that the DAO executes via on-chain vote against doxxed member's interests.
