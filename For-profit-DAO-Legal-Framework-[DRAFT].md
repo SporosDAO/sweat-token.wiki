@@ -25,8 +25,6 @@ The SporosDAO LLC Operating Agreement will be consistent with the KaliCo Ricardi
     + Filing Form 8832 to elect c-corp tax treatment for the LLC in order to simplify tax filing. 21% flat corporate tax on behalf of the company. No K-1s for individual members with pass through tax obligations from the LLC that they'd have to personally carry without 8832 election.
     + If necessary, establish a bank account on behalf of the LLC linked to the DAO on-chain treasury.
 - Clarifies that there are no other members with any interest in the SporosDAO LLC.
-- Irrevocably delegates voting on behalf of all SporosDAO LLC members to [its KaliDAO smart contract](https://app.kalidao.xyz/daos/0x28FEac06Dc72188b385478b507f7c7a39a7026d5#) with Arbitrum One (Ethereum secured Level 2 chain) mainnet address [`0x28FEac06Dc72188b385478b507f7c7a39a7026d5`](https://arbiscan.io/address/0x28FEac06Dc72188b385478b507f7c7a39a7026d5).
-  + This clause protects DAO token holders from concentrated decision power of LLC members.
 
 The following part of the default KaliCo Series LLC which defines as LLC Members all parties controlling the private key of the Series Ethereum Address would need to be modified to satisfy the list of changes above:
 > THIS LIMITED LIABILITY COMPANY AGREEMENT (this “Agreement”) of
@@ -37,6 +35,9 @@ and formation of this KaliCo Ricardian LLC Series shall be evidenced by a Ricard
 All capitalized or highlighted terms not otherwise defined herein shall have the meanings
 ascribed in the Limited Liability Company Agreement of KaliCo Ricardian LLC (the
 “Master LLC Agreement”).
+
+- Irrevocably delegates voting on behalf of all SporosDAO LLC members to [its KaliDAO smart contract](https://app.kalidao.xyz/daos/0x28FEac06Dc72188b385478b507f7c7a39a7026d5#) with Arbitrum One (Ethereum secured Level 2 chain) mainnet address [`0x28FEac06Dc72188b385478b507f7c7a39a7026d5`](https://arbiscan.io/address/0x28FEac06Dc72188b385478b507f7c7a39a7026d5).
+  + This clause protects DAO token holders from concentrated decision power of LLC members.
 
 - Limits fiduciary duties and managerial responsibilities of SporosDAO LLC members.
   + This protects doxxed members from being liable for decisions that the DAO executes via on-chain vote against doxxed member's interests.
