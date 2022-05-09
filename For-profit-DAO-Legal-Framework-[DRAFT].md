@@ -125,7 +125,6 @@ The idea for warrants is derived from a combination of concepts previously used 
 When a new SporosDAO contributor wants to make a tribute to the DAO in the form of:
 - professional services (e.g. influencer campaign)
 - intellectual property (e.g. logo design, original software code)
-- capital (e.g. angel investments)
 
 they can digitally sign and execute a Contributor Agreement with the DAO, which provides them with:
 - governance voting tokens proportionate to the negotiated value of their tribute
@@ -141,3 +140,4 @@ Respectively the signed Contributor Agreement provides the DAO with:
 - Licensing Agreement for the software code or other digital assets
 - On-chain record of account linking the newly minted tokens to the tribute
 
+__Note__: The concept of tribute can be extended to early stage capital contributions (i.e. angel investments) via SAFE. KaliDAO is [working on streamlining fundraising](https://mirror.xyz/kalico.eth/jtUfkqGYDMhTdFl9E2T8EVdRhH-XUGSOURL0DL0b6n0). 
