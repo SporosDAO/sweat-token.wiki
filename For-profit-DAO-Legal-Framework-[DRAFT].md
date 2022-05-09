@@ -114,7 +114,7 @@ treasury assets, they establish a clearly identifiable and appropriate taxpayer 
 
 # Contributor Agreement
 
-To reduce tax and securities compliance filing in the early stages of DAOs before professional equity investment and liquidity for contributors, we are exploring the use of warrants (vs Profit Interest for LLC membership or Capital Interest for c-corp shareholders).
+To reduce tax and securities compliance filings in the early Sweat Equity stages of DAOs before professional equity investment and liquidity for contributors, we are exploring the use of warrants (vs Profit Interest for LLC membership or Capital Interest for c-corp shareholders).
 
 The idea for warrants is derived from a combination of concepts previously used successfully by reputable organizations such as Founder Institute. The following established agreements can be the basis for a new consolidated SporosDAO Contributor Agreement:
 - [Founder Institute Equity Collective Warrant](https://fi.co/agreements)
