@@ -14,7 +14,7 @@ KaliDAO provides one possible solution to the legal entity aspect of DAOs. [Kali
 
 [SporosDAO](https://www.sporosdao.xyz/) builds on the KaliDAO foundation and tries to address the other two regulatory aspects: securities and tax compliance. SporosDAO is mainly focused on web3 devcos (SaaS products) in a very early bootstrapping stage, when founders and several contributors get together to solve a problem that they are passionate about. This is the stage before VC fundraising. This is also the stage (first 12 months) when 90% of startups quit.
 
-Can we do better than 10% survival rate if we combine what we've learned from the open source software community with a better incentive design? You can read more about our [mission](https://www.notion.so/What-is-SporosDAO-e7c525e76c43467e86f60dc7b202a2b9) and Equity Collective hypothesis [here](https://www.notion.so/Equity-Collective-c9a612d1121349538b763e5a6f01e3a4).
+Can we do better than 10% survival rate if we combine what we've learned from the open source software community with a better incentive design? You can read more about our mission [here](https://www.notion.so/What-is-SporosDAO-e7c525e76c43467e86f60dc7b202a2b9) and our Sweat Equity Collective hypothesis [here](https://www.notion.so/Equity-Collective-c9a612d1121349538b763e5a6f01e3a4).
 
 The following diagram illustrates the high level architecture of the SporosDAO stack.
 
