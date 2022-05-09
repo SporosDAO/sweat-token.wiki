@@ -122,7 +122,7 @@ The idea for warrants is derived from a combination of concepts previously used 
 - [Founder Institute Mentor Agreement](https://fi.co/docs/mentor.pdf)
 - [YC SAFE (based on FI Warrant)](https://www.ycombinator.com/documents)
 
-When a new SporosDAO contributor wants to exchange (make a tribute) to the DAO in the form of:
+When a new SporosDAO contributor wants to make a tribute to the DAO in the form of:
 - professional services (e.g. influencer campaign)
 - intellectual property (e.g. logo design, original software code)
 - capital (e.g. angel investments)
