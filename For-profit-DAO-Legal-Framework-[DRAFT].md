@@ -24,11 +24,21 @@ The following diagram illustrates the high level architecture of the SporosDAO s
 
 The SporosDAO LLC Operating Agreement will be consistent with the KaliCo Ricardian LLC [Master LLC Operating Agreement](https://gateway.pinata.cloud/ipfs/QmUDZw3ALFXcbHvUseyjLeq8AbXDrQwfrwCdgL6XngiNnt) and will modify the initial Series LLC Operating Agreement [Schedule C of KaliCo Ricardian LLC Company Agreement]. The updated SporosDAO Series LLC Operating Agreement will address the following key provisions:
 - Identifies / doxxes the initial founding members of the SporosDAO LLC.
-  + These members will be responsible for:
+- Clarifies that there are no other members with any interest in the SporosDAO LLC.
+- The doxxed member(s) will be responsible for:
+  + Option 1:
     + Obtaining Tax ID (EIN) on behalf of the LLC.
     + Filing Form 8832 to elect c-corp tax treatment for the LLC in order to simplify tax filing. 21% flat corporate tax on behalf of the company. No K-1s for individual members with pass through tax obligations from the LLC that they'd have to personally carry without 8832 election.
     + If necessary, establish a bank account on behalf of the LLC linked to the DAO on-chain treasury.
-- Clarifies that there are no other members with any interest in the SporosDAO LLC.
+  + Option 2:
+    + An alternative to 8832 election could be for the LLC to have a single doxxed member in the form of a Delaware C-corp (let's name it DevCoDoxxed, Inc).
+    + In this scenario, DevCoDoxxed, Inc would be the single member of NewDevCo DAO LLC.
+    + Since the default tax treatment for single-member LLCs is pass through, there won't be a need to obtain a separate EIN fpr the LLC.
+    + DevCoDoxxed, Inc. will be dedicated to servicing NewDevCo LLC. DevCoDoxxed, Inc. will not have any transactions outside the ones required for the needs of NewDevCo LLC.
+    + This setup also allows for the use of the same 21% Tax Vault automation as in the case of 8832 election for the LLC.
+    + Furthermore in this case the warrants issued to contributors could be tied to a future liquidity event for DevCoDoxxed, Inc.
+    + If the supermajority of contributors votes to accept a Qualified Equity Investment or a liquidity event, their voting tokens can convert proportionally to DevCoDoxxed, Inc. shares.
+    + Note that this allows contributors the flexibility and collective power to control their destiny and decide via vote whether and on what terms to accept a financing or a liquidity event. This is very different than the traditional way of few c-corp board members making such decisions from an ivory tower.
 
 The following part of the default KaliCo Series LLC which defines as LLC Members all parties controlling the private key of the Series Ethereum Address would need to be modified to satisfy the list of changes above:
 > THIS LIMITED LIABILITY COMPANY AGREEMENT (this “Agreement”) of
