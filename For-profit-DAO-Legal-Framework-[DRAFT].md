@@ -34,7 +34,8 @@ The SporosDAO LLC Operating Agreement will be consistent with the KaliCo Ricardi
     + An alternative to 8832 election could be for the LLC to have a single doxxed member in the form of a Delaware C-corp (let's name it DevCoDoxxed, Inc).
     + In this scenario, DevCoDoxxed, Inc would be the single member of NewDevCo DAO LLC.
     + Since the default tax treatment for single-member LLCs is pass through, there won't be a need to obtain a separate EIN for the LLC.
-    + DevCoDoxxed, Inc. will be dedicated to servicing NewDevCo LLC. DevCoDoxxed, Inc. will not have any transactions outside the ones required for the needs of NewDevCo LLC.
+    + DevCoDoxxed, Inc. will be exclusively dedicated to servicing NewDevCo LLC. 
+    + DevCoDoxxed, Inc. will not have any transactions outside the ones required for the needs of NewDevCo LLC.
     + This setup also allows for the use of the same 21% Tax Vault automation as in the case of 8832 election for the LLC.
     + Furthermore in this case the warrants issued to contributors could be tied to a future liquidity event for DevCoDoxxed, Inc.
     + If the supermajority of contributors votes to accept a Qualified Equity Investment or a liquidity event, their voting tokens can convert proportionally to DevCoDoxxed, Inc. shares.
