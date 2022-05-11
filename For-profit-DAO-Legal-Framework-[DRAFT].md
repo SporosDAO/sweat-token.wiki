@@ -39,7 +39,7 @@ The SporosDAO LLC Operating Agreement will be consistent with the KaliCo Ricardi
     + This setup also allows for the use of the same 21% Tax Vault automation as in the case of 8832 election for the LLC.
     + Furthermore in this case the warrants issued to contributors could be tied to a future liquidity event for DevCoDoxxed, Inc.
     + If the supermajority of contributors votes to accept a Qualified Equity Investment or a liquidity event, their voting tokens can convert proportionally to DevCoDoxxed, Inc. shares.
-    + Note that this allows contributors the flexibility and collective power to control their destiny and decide via vote whether and on what terms to accept a financing or a liquidity event. This is very different than the traditional way of few c-corp board members making such decisions from an ivory tower.
+    + Note that this allows contributors the flexibility and collective power to control their destiny and decide via vote whether and on what terms to accept a financing or a liquidity event. This is very different from the traditional way of few c-corp board members making such decisions from an ivory tower.
 
 The following part of the default KaliCo Series LLC which defines as LLC Members all parties controlling the private key of the Series Ethereum Address would need to be modified to satisfy the list of changes above:
 > THIS LIMITED LIABILITY COMPANY AGREEMENT (this “Agreement”) of
