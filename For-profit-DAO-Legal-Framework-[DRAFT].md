@@ -10,9 +10,16 @@ Still there are several best practices that are becoming popular and allow DAOs 
 - [LeXpunK Legal Defense Protocol](https://github.com/LeXpunK-Army/LeXpunK_DAO_Defense_Protocol/blob/main/Operator's%20Manual%20-%20LeXpunK%20Legal%20Defense%20Protocol.pdf)
 - [The Taxation of Decentralized Finance](https://www.friedfrank.com/siteFiles/Publications/Schwartz%20(02-07-2022).pdf)
 
-KaliDAO provides one possible solution to the legal entity aspect of DAOs. [KaliDAO's Ricardian Series LLC](https://docs.kalidao.xyz/#kalico-ricardian-llc) approach enables new _for-profit_ DAOs to be created with a click of a button by minting an NFT for a series LLC under the Ricardian Master LLC. Each NFT is attached to a new instance of the [KaliDAO smart contract](https://github.com/kalidao/kali-contracts/blob/main/contracts/KaliDAO.sol) which provides a number of benefits and [features](https://docs.kalidao.xyz/#features) for web3 builders to get started.
+KaliDAO provides one possible solution to the legal entity aspect of DAOs. [KaliDAO's Ricardian Series LLC](https://docs.kalidao.xyz/#kalico-ricardian-llc) approach enables new _for-profit_ DAOs to be created with a click of a button by minting an NFT for a series LLC under the Ricardian Master LLC. Each NFT is attached to a new instance of the [KaliDAO smart contract](https://github.com/kalidao/kali-contracts/blob/main/contracts/KaliDAO.sol) which provides a number of benefits and [features](https://docs.kalidao.xyz/#features) for web3 builders to get started. KaliDAO also provides the flexibility for founders to attach their own LLC, UNA or other legal entity to the smart contract. In essence KaliDAO provides on-chain legal presence of a DAO with the following properties:
+- Limitation of Liability
+- Corporate Personhood
+- Tax Entity
 
-[SporosDAO](https://www.sporosdao.xyz/) builds on the KaliDAO foundation and tries to address the other two regulatory aspects: securities and tax compliance. SporosDAO is mainly focused on web3 devcos (deSaaS products) in a very early bootstrapping stage, when founders and several contributors get together to solve a problem that they are passionate about. This is the stage before VC fundraising. This is also the stage (first 12 months) when 90% of startups quit.
+[SporosDAO](https://www.sporosdao.xyz/) builds on the KaliDAO foundation and tries to address the other two regulatory aspects: 
+- Securities compliance
+- Tax compliance. 
+
+SporosDAO is mainly focused on web3 devcos (deSaaS products) in a very early bootstrapping stage, when founders and several contributors get together to solve a problem that they are passionate about. This is the stage before VC fundraising. This is also the stage (first 12 months) when 90% of startups quit.
 
 Can we do better than 10% survival rate if we combine what we've learned from the open source software community with a better incentive design? You can read more about our mission [here](https://www.notion.so/What-is-SporosDAO-e7c525e76c43467e86f60dc7b202a2b9) and our Sweat Equity Collective hypothesis [here](https://www.notion.so/Equity-Collective-c9a612d1121349538b763e5a6f01e3a4).
 
