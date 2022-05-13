@@ -150,7 +150,7 @@ A DAO and a contributor agree on exchanging a tribute for DAO tokens in one atom
 To unpack the steps of this atomic transaction, when a new SporosDAO contributor wants to make a tribute to the DAO in the form of:
 - professional services (e.g. influencer campaign)
 - intellectual property (e.g. logo design, original software code)
-- capital contribution in liquid tokens or other assets such as paid cloud services 
+- capital contribution in NFTs, liquid tokens or other assets such as paid web2 cloud services 
 
 they digitally sign with their web3 wallet and execute the Tribute Agreement with the DAO, which provides them with:
 - governance voting tokens proportionate to the negotiated value of their tribute
@@ -165,9 +165,9 @@ Respectively the signed Contributor Agreement provides the DAO with:
 - Developer Certificate of Origin
 - Licensing Agreement for the software code or other digital assets
 - On-chain record of account linking the newly minted tokens to the tribute
-- Ownership of the materials or capital provided via tribute
+- Ownership of the materials or assets provided via tribute
 
-__Note__: The concept of tribute can be extended to early stage capital contributions (i.e. angel investments) via SAFE. KaliDAO is [working on streamlining fundraising](https://mirror.xyz/kalico.eth/jtUfkqGYDMhTdFl9E2T8EVdRhH-XUGSOURL0DL0b6n0). 
+__Note__: When the intention is to offer a private sale of tokens to multiple accredited investors in one batch, KaliDAO's 'sale' contract may be more convenient than 'tribute'. KaliDAO is [working on streamlining fundraising](https://mirror.xyz/kalico.eth/jtUfkqGYDMhTdFl9E2T8EVdRhH-XUGSOURL0DL0b6n0). 
 
 ## Graduation options
 
