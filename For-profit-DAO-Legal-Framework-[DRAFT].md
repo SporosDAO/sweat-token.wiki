@@ -81,6 +81,8 @@ _Note_: doxxed members can be physical persons or legal entities (such as LLC or
 
 _Note_: The language used in the [KaliCo Ricardian LLC Company Agreement](https://gateway.pinata.cloud/ipfs/QmUDZw3ALFXcbHvUseyjLeq8AbXDrQwfrwCdgL6XngiNnt) which limits fiduciary duties of the KaliCo LLC as a _Member_ of the Master LLC may be applicable in large parts to the doxxed members of SporosDAO. It has the intention of delegating all decisions to the individual Series LLCs members and hence rightfully limits the duties of the Master Member. The SporosDAO Operating Agreement can adopt similar language and defer voting power from the doxxed members to the entities who control the SporosDAO Series LLC smart contract.
 
+_Note_: Mike Rossetti developed an LLC Operating Agreement for Slicing Pie Grunt Funds which are conceptually similar to Sweat Token Smart Contracts. The Grunt Fund LLC Operating Agreement is available [here](https://slicingpie.com/matthew-rossetti/).
+
 > __4.3 Performance of Duties.__
 
 > (a) Notwithstanding anything herein or in any Separate Series Operating
