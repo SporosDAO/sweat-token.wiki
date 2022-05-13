@@ -169,7 +169,7 @@ Respectively the signed Contributor Agreement provides the DAO with:
 
 __Note__: The concept of tribute can be extended to early stage capital contributions (i.e. angel investments) via SAFE. KaliDAO is [working on streamlining fundraising](https://mirror.xyz/kalico.eth/jtUfkqGYDMhTdFl9E2T8EVdRhH-XUGSOURL0DL0b6n0). 
 
-## Graduation events
+## Graduation options
 
 The Tribute Agreement will be flexible enough to allow the DAO to graduate from sweat equity stage to its next growth stage. Some typical graduation events are:
 - DAO reaches a Qualified Equity Investment Event.
