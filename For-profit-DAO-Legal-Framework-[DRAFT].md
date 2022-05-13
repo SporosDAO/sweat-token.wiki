@@ -130,7 +130,7 @@ income tax not being paid previously, but where a clear taxpayer or obligation t
 to be definitively established. As the proposed entity structures results in dominion and control of the
 treasury assets, they establish a clearly identifiable and appropriate taxpayer for income tax purposes. 
 
-# Contributor Agreement
+# Tribute Agreement
 
 To reduce tax and securities compliance filings in the early Sweat Equity stages of DAOs before professional equity investment and liquidity for contributors, we are exploring the use of warrants (vs Profit Interest for LLC membership or Capital Interest for c-corp shareholders).
 
@@ -140,11 +140,19 @@ The idea for warrants is derived from a combination of concepts previously used 
 - [Founder Institute Mentor Agreement](https://fi.co/docs/mentor.pdf)
 - [YC SAFE (based on FI Warrant)](https://www.ycombinator.com/documents)
 
-When a new SporosDAO contributor wants to make a tribute to the DAO in the form of:
+## Atomic exchange
+
+A DAO and a contributor agree on exchanging a tribute for DAO tokens in one atomic transaction. Either all of the following steps succeed by both parties signing or all steps fail:
+1. Contributor transfers all rights to ownership of the tribute to the DAO.
+2. DAO transfers negotiated amount of sweat tokens to contributor.
+3. DAO warrants to share future equity with contributor proportional to the amount of DAO sweat tokens owned by contributor.
+
+To unpack the steps of this atomic transaction, when a new SporosDAO contributor wants to make a tribute to the DAO in the form of:
 - professional services (e.g. influencer campaign)
 - intellectual property (e.g. logo design, original software code)
+- capital contribution in liquid tokens or other assets such as paid cloud services 
 
-they can digitally sign and execute a Contributor Agreement with the DAO, which provides them with:
+they digitally sign with their web3 wallet and execute the Tribute Agreement with the DAO, which provides them with:
 - governance voting tokens proportionate to the negotiated value of their tribute
 - ability to use their voting tokens to steer the direction of the DAO as a whole
 - ability to participate in future upside via Equity Collective Warrant terms without triggering complex personal tax events that usually arise from using profit interest grants (for LLCs), stock grants (c-corp) or vesting option grants (c-corp).
@@ -157,5 +165,19 @@ Respectively the signed Contributor Agreement provides the DAO with:
 - Developer Certificate of Origin
 - Licensing Agreement for the software code or other digital assets
 - On-chain record of account linking the newly minted tokens to the tribute
+- Ownership of the materials or capital provided via tribute
 
 __Note__: The concept of tribute can be extended to early stage capital contributions (i.e. angel investments) via SAFE. KaliDAO is [working on streamlining fundraising](https://mirror.xyz/kalico.eth/jtUfkqGYDMhTdFl9E2T8EVdRhH-XUGSOURL0DL0b6n0). 
+
+## Graduation events
+
+The Tribute Agreement will be flexible enough to allow the DAO to graduate from sweat equity stage to its next growth stage. Some typical graduation events are:
+- DAO reaches a Qualified Equity Investment Event.
+  + For example over $1M term sheet by a VC firm to help with growth.
+  + This may require the governance tokens to transfer into a new smart contract with different tokenomics.
+  + This may require the DAO LLC to transition into a Delaware C-corp that most VCs are used to working with.
+- DAO reaches Qualified Liquidity Event. 
+  + For example there is enough runway, growth momentum and margins to attract community interest to own tokens as investments.
+  + Majority token holders vote to enable token transferability and participate in community created DEX LPs.
+
+_Note_: Graduation from sweat equity stage is not automatic and will likely come with new requirements, filings and processes for securities and tax compliance!
