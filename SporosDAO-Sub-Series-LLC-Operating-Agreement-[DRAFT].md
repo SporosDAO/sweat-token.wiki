@@ -1,14 +1,13 @@
-__NOTE__: This is an experimental document draft. Only for educational purposes. Not legal advise.
+__NOTE__: This is an experimental document draft. Only for educational purposes. Not legal advise, recommendation or counseling.
 
-_NOTE_: This is an attempt to modify the default Ricardian LLC sub-series Operating Agreement in a way that it accommodates the intention of the [for-profit DAO framework](https://github.com/SporosDAO/sweat-token/wiki/For-profit-DAO-Legal-Framework-%5BDRAFT%5D).
+_NOTE_: This is an attempt to adapt the default Ricardian LLC sub-series Operating Agreement to the SporosDAO [for-profit legal framework](https://github.com/SporosDAO/sweat-token/wiki/For-profit-DAO-Legal-Framework-%5BDRAFT%5D).
 
 
 ***
 
 
-# SCHEDULE C
-# SEPARATE SERIES OPERATING AGREEMENT
-
+## SCHEDULE C
+## SEPARATE SERIES OPERATING AGREEMENT
 ## Ricardian LLC, [RicardianId] Series 
 
 _____________________________________________________
@@ -18,17 +17,15 @@ _____________________________________________________
 
 THIS LIMITED LIABILITY COMPANY AGREEMENT (this “Agreement”) of Ricardian LLC, [RicardianId] Series, a Delaware limited liability company (the “Company”), is effective among the party or parties controlling the private key of the Series Ethereum Address (as defined below) (such party or parties, the “Members”). The acceptance and formation of this Ricardian LLC Series shall be evidenced by a Ricardian Mint. All capitalized or highlighted terms not otherwise defined herein shall have the meanings ascribed in the Limited Liability Company Agreement of Ricardian LLC (the “Master LLC Agreement”).
 
-RECITALS
+## RECITALS
 
-The Company has been organized as a separate Series of the Master LLC in accordance with the Delaware Limited Liability Company Act, 6 Del. C. Section 18-101, et seq. (as amended from time to time, the “Act”).
-
-The Master LLC Certificate of Formation includes a notice of limitation of liabilities of series limited liability company interests in accordance with Section 18-215(b) of the Act.
-
-LexDAO, the sole member of the Master LLC, desires to facilitate the convenient formation of limited liability accounts on Ethereum, and to this end, invites the Company to establish a Series subject to the terms of the Master LLC Agreement.
+1. The Company has been organized as a separate Series of the Master LLC in accordance with the Delaware Limited Liability Company Act, 6 Del. C. Section 18-101, et seq. (as amended from time to time, the “Act”).
+1. The Master LLC Certificate of Formation includes a notice of limitation of liabilities of series limited liability company interests in accordance with Section 18-215(b) of the Act.
+1. LexDAO, the sole member of the Master LLC, desires to facilitate the convenient formation of limited liability accounts on Ethereum, and to this end, invites the Company to establish a Series subject to the terms of the Master LLC Agreement.
 
 NOW, THEREFORE, in consideration of the agreements and obligations set forth herein and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Members agree as follows:
 
-ARTICLE 1 ORGANIZATIONAL MATTERS
+## __ARTICLE 1__ ORGANIZATIONAL MATTERS
 
 Smart Contract. This Agreement is entered into through a Ricardian Mint and is otherwise documented on IPFS at ricardianllc.eth. Any amendments to this Agreement shall only be valid if made with a Confirmed Transaction with the `updateTokenDetails()` function of the Ricardian Smart Contract and as otherwise permitted under this Agreement and the Master LLC Agreement. Any signature or execution made through the use of private keys on Ethereum for any matters relating to the Master LLC or a Series LLC, including, but not limited to, a Ricardian Mint or Ricardian Revocation, shall be valid, as if signed in writing.
 
