@@ -1,6 +1,5 @@
-__NOTE__: This is an experimental document draft. Only for educational purposes. Not legal advise, recommendation or counseling.
-
-_NOTE_: This is an attempt to adapt the default Ricardian LLC sub-series Operating Agreement to the SporosDAO [for-profit legal framework](https://github.com/SporosDAO/sweat-token/wiki/For-profit-DAO-Legal-Framework-%5BDRAFT%5D).
+__NOTE__: This is an experimental document draft attempting to adapt the default Ricardian LLC sub-series Operating Agreement to the SporosDAO [for-profit legal framework](https://github.com/SporosDAO/sweat-token/wiki/For-profit-DAO-Legal-Framework-%5BDRAFT%5D)
+. __Not legal advise, recommendation or counseling. Only for educational purposes.__
 
 
 ***
