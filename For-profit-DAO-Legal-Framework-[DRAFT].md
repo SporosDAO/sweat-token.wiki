@@ -82,7 +82,8 @@ https://delcode.delaware.gov/title6/c018/sc04/index.html
 > 9.	PARTICIPATING IN THE TRACER DAO UNDER THIS AGREEMENT IS NOT PROHIBITED UNDER THE LAWS OF YOUR JURISDICTION OR UNDER THE LAWS OF ANY OTHER JURISDICTION TO WHICH YOU MAY BE SUBJECT AND YOU ARE AND WILL CONTINUE TO BE IN FULL COMPLIANCE WITH APPLICABLE LAWS (INCLUDING, BUT NOT LIMITED TO, IN COMPLIANCE WITH ANY TAX OR DISCLOSURE OBLIGATIONS TO WHICH YOU MAY BE SUBJECT IN ANY APPLICABLE JURISDICTION); AND
 > 10.	YOU HAVE READ, FULLY UNDERSTOOD, AND ACCEPT THIS DISCLAIMER AND ALL THE TERMS CONTAINED IN THE PARTICIPATION AGREEMENT.
 
-  + Separately warrants that governance tokens may convert to ownership in the future if and when there is a Qualifying Liquidity Event.
+  + Separately warrants that governance tokens may convert to ownership in the future if and when there is a Qualifying Investment/Liquidity Event.
+_Note_: Mike Rossetti developed an LLC Operating Agreement for [Slicing Pie](https://slicingpie.com/) Grunt Funds which are conceptually similar to Sweat Token Smart Contracts. The Grunt Fund LLC Operating Agreement is available [here](https://slicingpie.com/matthew-rossetti/). It outlines how Grunt Fund participation converts to ownership upon certain trigger events (investment, acquisition, etc).
 
 - Limits fiduciary duties and managerial responsibilities of SporosDAO LLC members.
   + This protects doxxed members from being liable for decisions that the DAO executes via on-chain vote against doxxed member's interests.
@@ -97,7 +98,6 @@ _Note_: doxxed members can be physical persons or legal entities (such as LLC or
 
 _Note_: The language used in the [KaliCo Ricardian LLC Company Agreement](https://gateway.pinata.cloud/ipfs/QmUDZw3ALFXcbHvUseyjLeq8AbXDrQwfrwCdgL6XngiNnt) which limits fiduciary duties of the KaliCo LLC as a _Member_ of the Master LLC may be applicable in large parts to the doxxed members of SporosDAO. It has the intention of delegating all decisions to the individual Series LLCs members and hence rightfully limits the duties of the Master Member. The SporosDAO Operating Agreement can adopt similar language and defer voting power from the doxxed members to the entities who control the SporosDAO Series LLC smart contract.
 
-_Note_: Mike Rossetti developed an LLC Operating Agreement for [Slicing Pie](https://slicingpie.com/) Grunt Funds which are conceptually similar to Sweat Token Smart Contracts. The Grunt Fund LLC Operating Agreement is available [here](https://slicingpie.com/matthew-rossetti/).
 
 > __4.3 Performance of Duties.__
 
