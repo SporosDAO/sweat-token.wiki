@@ -82,6 +82,9 @@ https://delcode.delaware.gov/title6/c018/sc04/index.html
 > 9.	PARTICIPATING IN THE TRACER DAO UNDER THIS AGREEMENT IS NOT PROHIBITED UNDER THE LAWS OF YOUR JURISDICTION OR UNDER THE LAWS OF ANY OTHER JURISDICTION TO WHICH YOU MAY BE SUBJECT AND YOU ARE AND WILL CONTINUE TO BE IN FULL COMPLIANCE WITH APPLICABLE LAWS (INCLUDING, BUT NOT LIMITED TO, IN COMPLIANCE WITH ANY TAX OR DISCLOSURE OBLIGATIONS TO WHICH YOU MAY BE SUBJECT IN ANY APPLICABLE JURISDICTION); AND
 > 10.	YOU HAVE READ, FULLY UNDERSTOOD, AND ACCEPT THIS DISCLAIMER AND ALL THE TERMS CONTAINED IN THE PARTICIPATION AGREEMENT.
 
+  + [a16z's governance delegation agreement](The a16z governance delegation agreement might suggest ways to delegate LLC member voting rights to sweat equity contributors:
+<https://github.com/a16z/crypto-governance/blob/main/delegation/delegation_letter.md>) has language that could be helpful in this context of delegating LLC membership voting rights to sweat equity contributors.
+
   + Separately warrants that governance tokens may convert to ownership in the future if and when there is a Qualifying Investment/Liquidity Event.
 _Note_: Mike Rossetti developed an LLC Operating Agreement for [Slicing Pie](https://slicingpie.com/) Grunt Funds which are conceptually similar to Sweat Token Smart Contracts. The Grunt Fund LLC Operating Agreement is available [here](https://slicingpie.com/matthew-rossetti/). It outlines how Grunt Fund participation converts to ownership upon certain trigger events (investment, acquisition, etc).
 
