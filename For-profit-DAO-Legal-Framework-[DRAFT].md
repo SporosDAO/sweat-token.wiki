@@ -96,6 +96,9 @@ https://delcode.delaware.gov/title6/c018/sc04/index.html
   + Separately warrants that governance tokens may convert to ownership in the future if and when there is a Qualifying Investment/Liquidity Event.
 _Note_: Mike Rossetti developed an LLC Operating Agreement for [Slicing Pie](https://slicingpie.com/) Grunt Funds which are conceptually similar to Sweat Token Smart Contracts. The Grunt Fund LLC Operating Agreement is available [here](https://slicingpie.com/matthew-rossetti/). It outlines how Grunt Fund participation converts to ownership upon certain trigger events (investment, acquisition, etc).
 
+_Note_: [One page SAFT](https://github.com/BranDAOn/OP-SAFT/blob/main-(non-U.S.-investor)/FORM-OF-OP-SAFT.md) includes simple definition of Qualifying Investment/Liquidity event:
+> If a Next Token Pricing or Public Distribution Event occurs, the Investor will obtain Future Token Rights on the date of such Next Token Pricing or Public Distribution Event.
+
 - Limits fiduciary duties and managerial responsibilities of SporosDAO LLC members.
   + This protects doxxed members from being liable for decisions that the DAO executes via on-chain vote against doxxed member's interests.
   + Since all voting is irrevocably delegated to the smart contract, doxxed LLC members have very limited ability to act on behalf of the LLC without an approval vote from smart contract token holders.
