@@ -53,7 +53,8 @@ The SporosDAO LLC Operating Agreement will be consistent with the KaliCo Ricardi
 > 7.5 Tax Representative. The Members shall select a "Tax Representative," who shall be the "partnership representative" of the DAO LLC within the meaning of Section 6223(a) of the Internal Revenue Code of 1986. If any state or local tax law provides for a partnership representative or person having similar rights, powers, authority or obligations (including as a "tax matters partner"), the Tax Representative shall also serve in such capacity. The Tax Representative may resign at any time. If a Tax Representative ceases to serve as such for any reason, the DAO LLC itself will automatically and immediately become the new (acting) Tax Representative until a new Tax Representative is selected by the Members as provided in this Agreement.
 
 
-The following part of the default KaliCo Series LLC which defines as LLC Members all parties controlling the private key of the Series Ethereum Address would need to be modified to satisfy the list of changes above:
+The following part of the default KaliCo Series LLC which defines as LLC Members all parties controlling the private key of the Series Ethereum Address would need to be modified to satisfy the list of changes above and clarify that members are the parties who deployed the initial DAO contract (the founder/s), but not parties who obtain voting voting sweat tokens:
+
 > THIS LIMITED LIABILITY COMPANY AGREEMENT (this “Agreement”) of
 >KaliCo Ricardian LLC, [RicardianId] Series, a Delaware limited liability company (the
 “Company”), is effective among the party or parties controlling the private key of the Series
