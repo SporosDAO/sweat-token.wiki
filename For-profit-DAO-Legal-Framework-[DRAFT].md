@@ -93,7 +93,14 @@ _Note_: This approach is well documented in the [Tracer DAO contract](https://et
 _Note_: [KaliDAO's Delaware LLC Operating Agreement template](https://github.com/kalidao/kali-legal/blob/main/formation/llc/DelawareOA.md) includes language to this effect:
 > 5.1.2 Except as otherwise provided in this Agreement, all decisions and documents relating to the management and operation of the DAO LLC shall be made and determined by recorded votes of the Members' interests in the DAO LLC secured and denominated on a public blockchain ("Cryptographic Units") under the then-existing consensus rules of such Cryptographic Units as detailed on Schedule 1 (such determination, "Cryptographic Consensus").
 
-_Note_:  [a16z's Open Source governance delegation agreement](<https://github.com/a16z/crypto-governance/blob/main/delegation/delegation_letter.md>): The a16z governance delegation agreement might suggest ways to delegate LLC member voting rights to sweat equity contributors.
+[TracerDAO's Participation Agreement](https://tracer.finance/radar/tracer-dao-agreement/) also covers several other important aspects:
+> 1. An explanation of Tracer DAO’s governance mechanism;
+> 2. DAO members releasing other DAO members from claims arising in connection with the Tracer project;
+> 3. DAO members waiving their claims against other DAO members;
+> 4. A limitation of liability for DAO members in relation to loss or damage arising under or in connection with the use of Tracer’s contracts; and
+> 5. In-built complaints and dispute resolution procedures for problems and disputes arising in connection with the Tracer project.
+
+_Note_:  [a16z's Open Source governance delegation agreement](<https://github.com/a16z/crypto-governance/blob/main/delegation/delegation_letter.md>): The a16z governance delegation agreement is a helpful reference for delegating voting rights from one token holder to another.
 
   + Separately warrants that governance tokens may convert to ownership in the future if and when there is a Qualifying Investment/Liquidity Event.
 
