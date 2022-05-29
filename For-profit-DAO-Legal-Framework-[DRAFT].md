@@ -32,7 +32,7 @@ The following diagram illustrates the high level architecture of the SporosDAO s
 The SporosDAO LLC Operating Agreement will be consistent with the KaliCo Ricardian LLC [Master LLC Operating Agreement](https://gateway.pinata.cloud/ipfs/QmUDZw3ALFXcbHvUseyjLeq8AbXDrQwfrwCdgL6XngiNnt) and will modify the initial Series LLC Operating Agreement [Schedule C of KaliCo Ricardian LLC Company Agreement]. The updated SporosDAO Series LLC Operating Agreement will address the following key provisions:
 - Identifies / doxxes the initial founding members of the SporosDAO LLC.
 - Clarifies that there are no other members with any interest in the SporosDAO LLC.
-- The doxxed member(s) will be responsible for:
+- The doxxed member(s) will be responsible for interaction with authorities, legal and tax advisors:
   + Option 1:
     + Obtaining Tax ID (EIN) on behalf of the LLC.
     + Filing Form 8832 to elect c-corp tax treatment for the LLC in order to simplify tax filing. 21% flat corporate tax on behalf of the company. No K-1s for individual members with pass through tax obligations from the LLC that they'd have to personally carry without 8832 election.
@@ -47,6 +47,11 @@ The SporosDAO LLC Operating Agreement will be consistent with the KaliCo Ricardi
     + Furthermore in this case the warrants issued to contributors (see below) could be tied to a future liquidity event for DevCoDoxxed, Inc.
     + If the supermajority of contributors votes to accept a Qualified Equity Investment or a liquidity event, their voting tokens can convert proportionally to DevCoDoxxed, Inc. shares.
     + Note that this allows contributors the flexibility and collective power to control their destiny and decide via vote whether and on what terms to accept a financing or a liquidity event. This is very different from the traditional way of few c-corp board members making such decisions from an ivory tower.
+
+  + [KaliDAO's Delaware LLC Operating Agreement template](https://github.com/kalidao/kali-legal/blob/main/formation/llc/DelawareOA.md) includes language for tax representation:
+
+> 7.5 Tax Representative. The Members shall select a "Tax Representative," who shall be the "partnership representative" of the DAO LLC within the meaning of Section 6223(a) of the Internal Revenue Code of 1986. If any state or local tax law provides for a partnership representative or person having similar rights, powers, authority or obligations (including as a "tax matters partner"), the Tax Representative shall also serve in such capacity. The Tax Representative may resign at any time. If a Tax Representative ceases to serve as such for any reason, the DAO LLC itself will automatically and immediately become the new (acting) Tax Representative until a new Tax Representative is selected by the Members as provided in this Agreement.
+
 
 The following part of the default KaliCo Series LLC which defines as LLC Members all parties controlling the private key of the Series Ethereum Address would need to be modified to satisfy the list of changes above:
 > THIS LIMITED LIABILITY COMPANY AGREEMENT (this “Agreement”) of
@@ -82,8 +87,10 @@ https://delcode.delaware.gov/title6/c018/sc04/index.html
 > 9.	PARTICIPATING IN THE TRACER DAO UNDER THIS AGREEMENT IS NOT PROHIBITED UNDER THE LAWS OF YOUR JURISDICTION OR UNDER THE LAWS OF ANY OTHER JURISDICTION TO WHICH YOU MAY BE SUBJECT AND YOU ARE AND WILL CONTINUE TO BE IN FULL COMPLIANCE WITH APPLICABLE LAWS (INCLUDING, BUT NOT LIMITED TO, IN COMPLIANCE WITH ANY TAX OR DISCLOSURE OBLIGATIONS TO WHICH YOU MAY BE SUBJECT IN ANY APPLICABLE JURISDICTION); AND
 > 10.	YOU HAVE READ, FULLY UNDERSTOOD, AND ACCEPT THIS DISCLAIMER AND ALL THE TERMS CONTAINED IN THE PARTICIPATION AGREEMENT.
 
-  + [a16z's governance delegation agreement](The a16z governance delegation agreement might suggest ways to delegate LLC member voting rights to sweat equity contributors:
-<https://github.com/a16z/crypto-governance/blob/main/delegation/delegation_letter.md>) has language that could be helpful in this context of delegating LLC membership voting rights to sweat equity contributors.
+  + [KaliDAO's Delaware LLC Operating Agreement template](https://github.com/kalidao/kali-legal/blob/main/formation/llc/DelawareOA.md) includes language to this effect:
+> 5.1.2 Except as otherwise provided in this Agreement, all decisions and documents relating to the management and operation of the DAO LLC shall be made and determined by recorded votes of the Members' interests in the DAO LLC secured and denominated on a public blockchain ("Cryptographic Units") under the then-existing consensus rules of such Cryptographic Units as detailed on Schedule 1 (such determination, "Cryptographic Consensus").
+
+  + [a16z's Open Source governance delegation agreement](<https://github.com/a16z/crypto-governance/blob/main/delegation/delegation_letter.md>): The a16z governance delegation agreement might suggest ways to delegate LLC member voting rights to sweat equity contributors.
 
   + Separately warrants that governance tokens may convert to ownership in the future if and when there is a Qualifying Investment/Liquidity Event.
 _Note_: Mike Rossetti developed an LLC Operating Agreement for [Slicing Pie](https://slicingpie.com/) Grunt Funds which are conceptually similar to Sweat Token Smart Contracts. The Grunt Fund LLC Operating Agreement is available [here](https://slicingpie.com/matthew-rossetti/). It outlines how Grunt Fund participation converts to ownership upon certain trigger events (investment, acquisition, etc).
