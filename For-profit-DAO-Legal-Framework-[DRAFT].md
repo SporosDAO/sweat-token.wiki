@@ -109,6 +109,8 @@ _Note_: Mike Rossetti developed an LLC Operating Agreement for [Slicing Pie](htt
 _Note_: [One page SAFT](https://github.com/BranDAOn/OP-SAFT/blob/main-(non-U.S.-investor)/FORM-OF-OP-SAFT.md) includes simple definition of Qualifying Investment/Liquidity event:
 > If a Next Token Pricing or Public Distribution Event occurs, the Investor will obtain Future Token Rights on the date of such Next Token Pricing or Public Distribution Event.
 
+_Note_: [LexDAO Token Warrant](https://github.com/lexDAO/token-warrant/blob/main/Kali%20-%20Token%20Warrant%20-%20TEMPLATE.docx) is another relevant reference designed for angel investors participating in crowd token sales.
+
 - Limits fiduciary duties and managerial responsibilities of SporosDAO LLC members.
   + This protects doxxed members from being liable for decisions that the DAO executes via on-chain vote against doxxed member's interests.
   + Since all voting is irrevocably delegated to the smart contract, doxxed LLC members have very limited ability to act on behalf of the LLC without an approval vote from smart contract token holders.
