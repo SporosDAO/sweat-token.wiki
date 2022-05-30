@@ -196,6 +196,8 @@ To unpack the steps of this atomic transaction, when a new SporosDAO contributor
 - intellectual property (e.g. logo design, original software code)
 - capital contribution in NFTs, liquid tokens or other assets such as paid web2 cloud services 
 
+_Note_: The contributor agreement will be closer to an [open source CLA](https://cla.developers.google.com/about/google-individual?csw=1) that covers transfer of IP and license rights, without triggering a taxation events on [phantom income](https://www.investopedia.com/terms/p/phantom-income.asp). This is different than a more traditional work-for-hire [Contributor Agreement](https://github.com/kalidao/kali-legal/blob/main/ops/ContributorAgreement.md) that transfer IP in exchange for currency payment, which triggers taxation events and tax compliance paperwork on behalf of organization and contributor: W-9 (US) / W-8 (non-US contributor), Form 1099 for payments over $600 in a given year.
+
 they digitally sign with their web3 wallet and execute the Tribute Agreement with the DAO, which provides them with:
 - governance voting tokens proportionate to the negotiated value of their tribute
 - ability to use their voting tokens to steer the direction of the DAO as a whole
