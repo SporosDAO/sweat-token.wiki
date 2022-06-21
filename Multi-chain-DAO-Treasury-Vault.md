@@ -15,3 +15,6 @@ One way forward seems to include the following steps:
   - Staking assets from a DAO vault.
   
 
+# Downstream benefits
+
+One possible downstream benefit includes implementing 21% tax withhodling for treasury assets of for-profit DAOs with c-corp tax treatment. For example a `TaxVault` contract can be given 21% stake in all DAO's cross-chain vaults. Periodically (once a month or quarter) the tax vault contract can automatically redeem, lock or stake assets of the DAO vaults to ensure there is enough available to pay taxes at the end of the year.
