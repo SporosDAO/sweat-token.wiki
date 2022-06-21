@@ -10,7 +10,7 @@ One way forward seems to include the following steps:
 1. Develop a `TreasuryVault` contract and allow DAOs to deploy it via [extension proposal](https://medium.com/@ivelin.atanasoff.ivanov/how-to-write-and-test-a-kalidao-extension-aa686193120a) on the exact same address on all ETH secured chains. Possibly using [this EIP-1820 method](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-1820.md#deployment-method).
 1. Potentially implement [ERC 4626](https://eips.ethereum.org/EIPS/eip-4626) as a Tokenized Vault Standard that allows integrating the vault on each chain with other apps.
 1. Use [Connext](https://twitter.com/ConnextWeekly/status/1539292404834086918) cross chain messaging to enable a DAO to initiate transactions from its native deployment chain (e.g. Arbitrum One) to any of its vualts deployed on the same or other ETH secured chains. Specifically enable:
-  - Transfers assets from any DAO vault (e.g. Optimism) to any address on the same chain (Optimism) or (optional) other ETH secured chains (e.g. zkSync).
+  - Transfering assets from any DAO vault (e.g. Optimism) to any address on the same chain (Optimism) or (optional) other ETH secured chains (e.g. zkSync).
   - Bridging assets from a DAO vault on one chain to a DAO vault on another chain.
   - Staking assets from a DAO vault.
   
