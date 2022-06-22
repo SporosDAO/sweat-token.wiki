@@ -12,6 +12,7 @@ One way forward seems to include the following steps:
     - Thorough review of main CREATE2 use cases [here](https://blog.openzeppelin.com/getting-the-most-out-of-create2/)
     - [EIP-2470: Singleton Factory](https://eips.ethereum.org/EIPS/eip-2470) using Create2
     - [Minimal Proxy Contract](https://blog.openzeppelin.com/deep-dive-into-the-minimal-proxy-contract/) pattern to save gas on deploying the same contracts to multiple addresses.
+    - [xdeployer](https://www.npmjs.com/package/xdeployer?activeTab=readme) a Hardhat plugin for safe use of CREATE2.
 1. Potentially implement [ERC 4626](https://eips.ethereum.org/EIPS/eip-4626) as a Tokenized Vault Standard that allows integrating the vault on each chain with other apps.
 1. Use [Connext](https://twitter.com/ConnextWeekly/status/1539292404834086918) cross chain messaging to enable a DAO to initiate transactions from its native deployment chain (e.g. Arbitrum One) to any of its vualts deployed on the same or other ETH secured chains. Specifically enable:
     - Transfering assets from any DAO vault (e.g. Optimism) to any address on the same chain (Optimism) or (optional) other ETH secured chains (e.g. zkSync).
