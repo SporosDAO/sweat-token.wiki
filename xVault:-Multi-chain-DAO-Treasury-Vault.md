@@ -15,7 +15,7 @@ One way forward seems to include the following steps:
     - [xdeployer](https://www.npmjs.com/package/xdeployer?activeTab=readme) a Hardhat plugin for safe use of CREATE2.
     - [create2deployer](https://github.com/pcaversaccio/create2deployer) smart contract deployed across 20 EVM chains to help with CREATE2 deployments. 
 1. Potentially implement [ERC 4626](https://eips.ethereum.org/EIPS/eip-4626) as a Tokenized Vault Standard that allows integrating the vault on each chain with other apps.
-1. Use [Connext](https://twitter.com/ConnextWeekly/status/1539292404834086918) cross chain messaging to enable a DAO to initiate transactions from its native deployment chain (e.g. Arbitrum One) to any of its vaults deployed on the same or other ETH secured chains. Specifically enable:
+1. Use [Connext/Nomad](https://twitter.com/ConnextWeekly/status/1539292404834086918) or [Layer0](https://layerzero.gitbook.io/docs/guides/master/how-to-send-a-message) cross chain messaging to enable a DAO to initiate transactions from its native deployment chain (e.g. Arbitrum One) to any of its vaults deployed on the same or other ETH secured chains. Specifically enable:
     - Transfering assets from any DAO vault (e.g. Optimism) to any address on the same chain (Optimism) or (optional) other ETH secured chains (e.g. zkSync).
     - Bridging assets from a DAO vault on one chain to a DAO vault on another chain.
     - Staking assets from a DAO vault.
