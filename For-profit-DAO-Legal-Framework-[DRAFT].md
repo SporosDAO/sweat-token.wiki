@@ -221,7 +221,7 @@ It is common for early contributors to help a bootstrapping project with equipme
 
 Another common alternative is leasing personal equipment to the company. However in the early days when there is nothing in the treasury, this is not very realistic.
 
-Until the treasury builds up some value, a reasonable approach is to let the company borrow equipment for free for some limited amount of time. Here is an example of [Loan Form](https://www.pandadoc.com/equipment-loan-form/) that provides the equipment owner legal protection while the equipment is used. Separately the DAO LLC can choose to reward the owner of the equipment with some amount of sweat tokens for the help. This exchange can be packaged in a tribute transaction similar to one used when a contributor provides open source code or graphics design in exchange for sweat equity tokens.
+Until the treasury builds up some value, a reasonable approach is to let the company borrow equipment for free for some limited amount of time. Here is an example of [Loan Form](https://www.pandadoc.com/equipment-loan-form/) that provides the equipment owner legal protection while the equipment is used. Separately the DAO LLC can choose to reward the owner of the equipment with some amount of sweat tokens for the help. This exchange can be packaged in a tribute transaction similar to one used when a contributor provides open source licensed code or graphics design (e.g. via MIT, Apache 2, CC0) in exchange for sweat equity tokens.
 
 ## Graduation options
 
