@@ -217,7 +217,7 @@ __Note__: When the intention is to offer a private sale of tokens to multiple ac
 
 ## Capital Contributions
 
-It is common for early contributors to help a bootstrapping project with equipment necessary to operate. Capital contributions is a common form but it comes with a long list of tax and equity rules that require an attorney to evaluate the situation and provide advice on a case by case basis.
+It is common for early contributors to help a bootstrapping project with equipment necessary to operate. [Capital contribution](https://www.fortenberrylaw.com/contributions-c-corporations/) is a common form but it comes with a long list of tax and equity rules that require an attorney to evaluate the situation and provide advice on a case by case basis.
 
 Another common alternative is [leasing personal equipment](https://www.activefilings.com/business-tax-loophole-leasing-assets-corporation/) to the company. However in the early days when there is nothing in the treasury, this is not very realistic.
 
