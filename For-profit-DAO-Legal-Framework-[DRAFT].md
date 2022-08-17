@@ -215,6 +215,14 @@ Respectively the signed Contributor Agreement provides the DAO with:
 
 __Note__: When the intention is to offer a private sale of tokens to multiple accredited investors in one batch, KaliDAO's 'sale' contract may be more convenient than 'tribute'. KaliDAO is [working on streamlining fundraising](https://mirror.xyz/kalico.eth/jtUfkqGYDMhTdFl9E2T8EVdRhH-XUGSOURL0DL0b6n0). 
 
+## Capital Contributions
+
+It is common for early contributors to help a bootstrapping project with equipment necessary to operate. Capital contributions is a common form but it comes with a long list of tax and equity implications.
+
+Another common alternative is leasing personal equipment to the company. This is not realistic in the early days when there is nothing in the treasury.
+
+Until the treasury builds up some value, a reasonable approach is to let the company borrow equipment for free for some limited amount of time. Here is an example [Loan Form](https://www.pandadoc.com/equipment-loan-form/).
+
 ## Graduation options
 
 The Tribute Agreement will be flexible enough to allow the DAO to graduate from sweat equity stage to its next growth stage. Some typical graduation events are:
