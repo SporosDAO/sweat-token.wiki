@@ -9,7 +9,7 @@ How does a DAO (and specifically a KaliDAO) manage a treasury assets across mult
 - Receiving money into EOA works on any EVM chain, but entangles personal with DAO/company assets.
 - Issue recognized in the DAO community. See interest in topic at NYC Hack 2022, Connext panel announcement on twitter.
 
-# Desired benefits
+# Requirements
 
 - Each DAO deploys its own proxy instance with xVault instance state entirely owned by the DAO itself. Reduces risk exposure. Vaults that hold state (assets) of many DAOs have a higher incentive for hackers to attack and less likely to refund stolen funds.
 - Same xVault address on all EVM chains. Users with EOAs expect this feature.
