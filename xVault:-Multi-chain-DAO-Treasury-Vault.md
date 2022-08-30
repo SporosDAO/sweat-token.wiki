@@ -18,7 +18,57 @@ How does a DAO (and specifically a KaliDAO) manage a treasury assets across mult
   - Should pausing allow multi-sigs? Smart contract guardian instead of an EOA signatory?
 - DAOs should be able to elect, remove and replace xVault guardian(s) via proposal vote.
 - xVault can be upgraded only by the owning DAO. Allows preserving same EMV address while future proving xVault functionality. Similar to EOA addresses where users benefit from wallet upgrades without changing the address. 
-- 
+- Allow DAO to enable a fallback bridge provider in case main bridging provider is compromised.
+- Allow guardian(s) to switch from main to backup bridge or from backup to main.
+- xVault guardian(s) should not be able to transfer funds. Only pause/unpause and switch bridges.
+- !Risk - xVault guard may potentially extort DAO by blocking funds.
+  - DAO can mitigate risk by:
+    - Authorizing multiple guards.
+    - Rotating guards periodically.
+    - Authorize different guards for different xVault chains.
+    - Compensate guards for the job with a legally binding performance agreement.
+    - Design an incentive mechanism that gives guards ability to stake assets on DAO's home chain. Assets can be slashed if guard does not perform xVault duties on target chain. Respectively guard gets compensation if they perform as agreed.
+- Eventually xVault guardians can be specialized agencies that act as traditional custodians with assumed liability. Except their responsibilities will be limited to guarding without any ability to access funds.
+
+- DAO can deploy xVault on new EMV chains as needed. 
+  - No need to deploy on all possible EVM chains from the start.
+  - DAO can deploy on a new chain only when it needs to transact on that chain.
+  - DAO can receive funds on the xVault address on any EVM chain even if xVault contract is not deployed on that chain.
+  - Address must be deterministic and practically impossible for anyone to front-run and steal funds. 
+  - xVault address hash must be based on:
+    - Seed phrase provided in DAO proposal to deploy xVault
+    - DAO EIP155 home address (chain ID: contract local chain address) AND
+    - A deployment ABI block that includes DAO's home EIP 155 address as a deployment constructor parameter that initializes the xVault deployment with the DAO's home address as the only owner of the xVault contract. The owner must not be possible to change after deployment.
+    - The cross chain CREATE2 deterministic address of the bridge provider(s) contracts. New bridge provider address(es) may be possible to change after deployment. However only xVault guardian(s) can switch from initial bridge provided in deployment constructor to a new bridge provider.
+- UI should offer a flow for DAO to propose, vote and deploy an xVault on designated chains. 
+  - Proposal parameters:
+    - xVault seed phrase
+    - initial bridge CREATE2 address
+  - Users should be able to see the deterministic xVault address
+  - Users should be alerted whether xVault is already deployed on target chains
+  - Users should be informed which chains this xVault (with same deterministic address) is already deployed on.
+  - Users should be alerted if the proposed xVault address does not match previously deployed DAO xVault address due to difference in seed phrase.
+  - Users should be able to reuse seed phrase from a previous deployment of their xVault on other EVM chains.
+
+- DAO should be able to pause/unpause their xVault via proposal on any and all chains where xVault is already deployed.
+
+- No xVault transactions must require funds to go through EOAs or multisigs. All transactions should show be easily traceable on-chain as originated and terminated into DAO owned contract addresses. This maintains a clean chain of custody and prevents entanglement between personal and company assets.
+
+- core xVault contract methods
+  - v1
+    - same chain transactions
+      - transfer
+      - transferTo
+      - receive
+    - bridge to/from same xVault address on other chains
+  - v2
+    - stake?
+    - interact with yield vaults (https://eips.ethereum.org/EIPS/eip-4626)
+
+- In order to minimize attack surface, xVault should not delegate arbitrary calls. It is possible that a compromised bridge may use xVault delegated generic calls to commit DAO to unintended obligations. That is a potentially unlimited risk exposure.
+
+
+
 
 # Possible Solution
 
