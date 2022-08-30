@@ -11,25 +11,13 @@ How does a DAO (and specifically a KaliDAO) manage a treasury assets across mult
 
 # Requirements
 
-- Each DAO deploys its own proxy instance with xVault instance state entirely owned by the DAO itself. Reduces risk exposure. Vaults that hold state (assets) of many DAOs have a higher incentive for hackers to attack and less likely to refund stolen funds.
-- Same xVault address on all EVM chains. Users with EOAs expect this feature.
-- Allow a designated xVault guardian to pause/unpaus xVault via signature (similar to Chief Financial Officer role). This is in cases when there is a known issue with xVault contract or cross chain bridge contract. Should allow time for social layer to fix underlying issue and then unpause the xVault.
-  - Should pausing be time bound? Pause expires after a timeout to prevent losing all DAO funds in case of guardian loses keys or becomes permanently unavailable.
-  - Should pausing allow multi-sigs? Smart contract guardian instead of an EOA signatory?
-- DAOs should be able to elect, remove and replace xVault guardian(s) via proposal vote.
-- xVault can be upgraded only by the owning DAO. Allows preserving same EMV address while future proving xVault functionality. Similar to EOA addresses where users benefit from wallet upgrades without changing the address. 
-- Allow DAO to enable a fallback bridge provider in case main bridging provider is compromised.
-- Allow guardian(s) to switch from main to backup bridge or from backup to main.
-- xVault guardian(s) should not be able to transfer funds. Only pause/unpause and switch bridges.
-- !Risk - xVault guard may potentially extort DAO by blocking funds.
-  - DAO can mitigate risk by:
-    - Authorizing multiple guards.
-    - Rotating guards periodically.
-    - Authorize different guards for different xVault chains.
-    - Compensate guards for the job with a legally binding performance agreement.
-    - Design an incentive mechanism that gives guards ability to stake assets on DAO's home chain. Assets can be slashed if guard does not perform xVault duties on target chain. Respectively guard gets compensation if they perform as agreed.
-- Eventually xVault guardians can be specialized agencies that act as traditional custodians with assumed liability. Except their responsibilities will be limited to guarding without any ability to access funds.
+## Same deterministic address on all EVM chains
 
+- Same xVault address on all EVM chains. Users with EOAs expect this feature.
+
+## Exclusive DAO Ownership
+
+- Each DAO deploys its own proxy instance with xVault instance state entirely owned by the DAO itself. Reduces risk exposure. Vaults that hold state (assets) of many DAOs have a higher incentive for hackers to attack and less likely to refund stolen funds.
 - DAO can deploy xVault on new EMV chains as needed. 
   - No need to deploy on all possible EVM chains from the start.
   - DAO can deploy on a new chain only when it needs to transact on that chain.
@@ -52,7 +40,28 @@ How does a DAO (and specifically a KaliDAO) manage a treasury assets across mult
 
 - DAO should be able to pause/unpause their xVault via proposal on any and all chains where xVault is already deployed.
 
+## Clean Separation from Personal Assets and Liability
+
 - No xVault transactions must require funds to go through EOAs or multisigs. All transactions should show be easily traceable on-chain as originated and terminated into DAO owned contract addresses. This maintains a clean chain of custody and prevents entanglement between personal and company assets.
+
+## Designated Guardian(s)
+
+- Allow a designated xVault guardian to pause/unpause xVault via signature (similar to Chief Financial Officer role). This is in cases when there is a known issue with xVault contract or cross chain bridge contract. Should allow time for social layer to fix underlying issue and then unpause the xVault.
+  - Should pausing be time bound? Pause expires after a timeout to prevent losing all DAO funds in case of guardian loses keys or becomes permanently unavailable.
+  - Should pausing allow multi-sigs? Smart contract guardian instead of an EOA signatory?
+- DAOs should be able to elect, remove and replace xVault guardian(s) via proposal vote.
+- xVault guardian(s) should not be able to transfer funds. Only pause/unpause and switch bridges.
+
+## Upgreadability
+
+- xVault can be upgraded only by the owning DAO. Allows preserving same EMV address while future proving xVault functionality. Similar to EOA addresses where users benefit from wallet upgrades without changing the address. 
+
+## Bridging Providers
+
+- Allow DAO to enable a fallback bridge provider in case main bridging provider is compromised.
+- Allow guardian(s) to switch from main to backup bridge or from backup to main.
+
+## Asset Management Functionality
 
 - core xVault contract methods
   - v1
@@ -67,6 +76,18 @@ How does a DAO (and specifically a KaliDAO) manage a treasury assets across mult
     - interact with yield vaults (https://eips.ethereum.org/EIPS/eip-4626)
     - Enable DAOs to authorize a Project Manager to use a budget of up to X tokens of a certain kind within a project deadline. When project manager initiates payments from the budget, the transactions should be directly between the DAO and contributor. No funds should be going through the project manager address. The transaction trace on-chain should show that the project manager approved a payment as per the DAO authorization, but the funds move from DAO xVault to an individual contributor (or a service provider company/DAO address) directly.
 
+
+## Known Risks
+
+- !Risk - xVault guard may potentially extort DAO by blocking funds.
+  - DAO can mitigate risk by:
+    - Authorizing multiple guards.
+    - Rotating guards periodically.
+    - Authorize different guards for different xVault chains.
+    - Compensate guards for the job with a legally binding performance agreement.
+    - Design an incentive mechanism that gives guards ability to stake assets on DAO's home chain. Assets can be slashed if guard does not perform xVault duties on target chain. Respectively guard gets compensation if they perform as agreed.
+- Eventually xVault guardians can be specialized agencies that act as traditional custodians with assumed liability. Except their responsibilities will be limited to guarding without any ability to access funds.
+
 - In order to minimize attack surface, xVault should not delegate arbitrary calls. It is possible that a compromised bridge may use xVault delegated generic calls to commit DAO to unintended obligations. That is a potentially unlimited risk exposure.
 
 
@@ -76,14 +97,13 @@ How does a DAO (and specifically a KaliDAO) manage a treasury assets across mult
 
 One way forward seems to include the following steps:
 
-1. Develop a `TreasuryVault` contract and allow DAOs to deploy it via [extension proposal](https://medium.com/@ivelin.atanasoff.ivanov/how-to-write-and-test-a-kalidao-extension-aa686193120a) on the exact same address on all ETH secured chains. Possibly using [`CREATE2`](https://docs.openzeppelin.com/cli/2.8/deploying-with-create2) (as suggested by [@2d_eddie](@2d_eddie)) or [this EIP-1820 method](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-1820.md#deployment-method).
+1. Develop an `xVault` contract and allow DAOs to deploy it via [extension proposal](https://medium.com/@ivelin.atanasoff.ivanov/how-to-write-and-test-a-kalidao-extension-aa686193120a) on the exact same address on all ETH secured chains. Possibly using [`CREATE2`](https://docs.openzeppelin.com/cli/2.8/deploying-with-create2) (as suggested by [@2d_eddie](@2d_eddie)) or [this EIP-1820 method](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-1820.md#deployment-method).
     - Some security traps with CREATE2 implementations are discussed [here](https://consensys.net/diligence/blog/2019/02/smart-contract-security-newsletter-16-create2-faq/) and [here](https://medium.com/@0age/the-promise-and-the-peril-of-metamorphic-contracts-9eb8b8413c5e).
     - Thorough review of main CREATE2 use cases [here](https://blog.openzeppelin.com/getting-the-most-out-of-create2/)
     - [EIP-2470: Singleton Factory](https://eips.ethereum.org/EIPS/eip-2470) using Create2
     - [Minimal Proxy Contract](https://blog.openzeppelin.com/deep-dive-into-the-minimal-proxy-contract/) pattern to save gas on deploying the same contracts to multiple addresses.
     - [xdeployer](https://www.npmjs.com/package/xdeployer?activeTab=readme) a Hardhat plugin for safe use of CREATE2.
     - [create2deployer](https://github.com/pcaversaccio/create2deployer) smart contract deployed across 20 EVM chains to help with CREATE2 deployments. 
-1. Potentially implement [ERC 4626](https://eips.ethereum.org/EIPS/eip-4626) as a Tokenized Vault Standard that allows integrating the vault on each chain with other apps.
 1. Use [Connext/Nomad](https://twitter.com/ConnextWeekly/status/1539292404834086918) or [Layer0](https://layerzero.gitbook.io/docs/guides/master/how-to-send-a-message) cross chain messaging to enable a DAO to initiate transactions from its native deployment chain (e.g. Arbitrum One) to any of its vaults deployed on the same or other ETH secured chains. Specifically enable:
     - Transfering assets from any DAO vault (e.g. Optimism) to any address on the same chain (Optimism) or (optional) other ETH secured chains (e.g. zkSync).
     - Bridging assets from a DAO vault on one chain to a DAO vault on another chain.
