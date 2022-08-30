@@ -65,6 +65,7 @@ How does a DAO (and specifically a KaliDAO) manage a treasury assets across mult
   - v2
     - stake?
     - interact with yield vaults (https://eips.ethereum.org/EIPS/eip-4626)
+    - Enable DAOs to authorize a Project Manager to use a budget of up to X tokens of a certain kind within a project deadline.
 
 - In order to minimize attack surface, xVault should not delegate arbitrary calls. It is possible that a compromised bridge may use xVault delegated generic calls to commit DAO to unintended obligations. That is a potentially unlimited risk exposure.
 
