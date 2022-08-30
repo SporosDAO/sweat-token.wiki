@@ -60,6 +60,7 @@ How does a DAO (and specifically a KaliDAO) manage a treasury assets across mult
       - transfer
       - transferTo
       - receive
+      - support any ERC20, ERC721, ERC1155 tokens
     - bridge to/from same xVault address on other chains
   - v2
     - stake?
