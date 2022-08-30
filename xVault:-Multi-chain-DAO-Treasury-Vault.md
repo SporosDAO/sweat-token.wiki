@@ -116,7 +116,7 @@ One way forward seems to include the following steps:
     - [Minimal Proxy Contract](https://blog.openzeppelin.com/deep-dive-into-the-minimal-proxy-contract/) pattern to save gas on deploying the same contracts to multiple addresses.
     - [xdeployer](https://www.npmjs.com/package/xdeployer?activeTab=readme) a Hardhat plugin for safe use of CREATE2.
     - [create2deployer](https://github.com/pcaversaccio/create2deployer) smart contract deployed across 20 EVM chains to help with CREATE2 deployments. 
-1. Use [Connext/Nomad](https://twitter.com/ConnextWeekly/status/1539292404834086918) or [Layer0](https://layerzero.gitbook.io/docs/guides/master/how-to-send-a-message) cross chain messaging to enable a DAO to initiate transactions from its native deployment chain (e.g. Arbitrum One) to any of its vaults deployed on the same or other ETH secured chains. Specifically enable:
+1. Use [Layer0](https://layerzero.gitbook.io/docs/guides/master/how-to-send-a-message), [Connext/Nomad](https://twitter.com/ConnextWeekly/status/1539292404834086918) or [Multichain](https://docs.multichain.org/developer-guide/anycall) cross chain messaging to enable a DAO to initiate transactions from its native deployment chain (e.g. Arbitrum One) to any of its vaults deployed on the same or other ETH secured chains. Specifically enable:
     - Transfering assets from any DAO vault (e.g. Optimism) to any address on the same chain (Optimism) or (optional) other ETH secured chains (e.g. zkSync).
     - Bridging assets from a DAO vault on one chain to a DAO vault on another chain.
     - Staking assets from a DAO vault.
@@ -127,7 +127,7 @@ One way forward seems to include the following steps:
 
 ## TaxVault
 
-One possible downstream benefit includes implementing 21% tax withhodling for treasury assets of for-profit DAOs with c-corp tax treatment. For example a `TaxVault` contract can be given 21% stake in all DAO's cross-chain vaults. Periodically (once a month or quarter) the tax vault contract can automatically redeem, lock or stake assets of the DAO vaults to ensure there is enough available to pay taxes at the end of the year.
+One possible downstream benefit includes implementing 21% tax withholding for treasury assets of for-profit DAOs with c-corp tax treatment. For example a `TaxVault` contract can be given 21% stake in all DAO's cross-chain vaults. Periodically (once a month or quarter) the tax vault contract can automatically redeem, lock or stake assets of the DAO vaults to ensure there is enough available to pay taxes at the end of the year.
 
 ## DataRoom
 
