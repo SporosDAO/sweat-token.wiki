@@ -1,7 +1,24 @@
 
 # The Problem
 
-As of June, 2022, it is not clear how a DAO (and specifically a KaliDAO) can manage treasury assets across multiple ETH secured chains. There are several issues related to that as described in [this thread](https://twitter.com/SporosDAO/status/1539223646295805953). Related discord discussion in public Kali channel [here](https://discordapp.com/channels/923399898769018921/941909391920222248/988560081903812619).
+How does a DAO (and specifically a KaliDAO) manage a treasury assets across multiple ETH secured chains. There are several issues related to that as described in [this thread](https://twitter.com/SporosDAO/status/1539223646295805953). Related discord discussion in public Kali channel [here](https://discordapp.com/channels/923399898769018921/941909391920222248/988560081903812619).
+
+- Funds lost - sent to the correct address but on the wrong chain. 
+- Gnosis Multisigs have the same problem. Not available on all EVM chains as EOAs are. See OP issue.
+- Cannot accept direct payments on chains other than DAO native. Users may have to bridge and then send payment.
+- Receiving money into EOA works on any EVM chain, but entangles personal with DAO/company assets.
+- Issue recognized in the DAO community. See interest in topic at NYC Hack 2022, Connext panel announcement on twitter.
+
+# Desired benefits
+
+- Each DAO deploys its own proxy instance with xVault instance state entirely owned by the DAO itself. Reduces risk exposure. Vaults that hold state (assets) of many DAOs have a higher incentive for hackers to attack and less likely to refund stolen funds.
+- Same xVault address on all EVM chains. Users with EOAs expect this feature.
+- Allow a designated xVault guardian to pause/unpaus xVault via signature (similar to Chief Financial Officer role). This is in cases when there is a known issue with xVault contract or cross chain bridge contract. Should allow time for social layer to fix underlying issue and then unpause the xVault.
+  - Should pausing be time bound? Pause expires after a timeout to prevent losing all DAO funds in case of guardian loses keys or becomes permanently unavailable.
+  - Should pausing allow multi-sigs? Smart contract guardian instead of an EOA signatory?
+- DAOs should be able to elect, remove and replace xVault guardian(s) via proposal vote.
+- xVault can be upgraded only by the owning DAO. Allows preserving same EMV address while future proving xVault functionality. Similar to EOA addresses where users benefit from wallet upgrades without changing the address. 
+- 
 
 # Possible Solution
 
