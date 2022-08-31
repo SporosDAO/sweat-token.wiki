@@ -116,11 +116,11 @@ One way forward seems to include the following steps:
     - [Minimal Proxy Contract](https://blog.openzeppelin.com/deep-dive-into-the-minimal-proxy-contract/) pattern to save gas on deploying the same contracts to multiple addresses.
     - [xdeployer](https://www.npmjs.com/package/xdeployer?activeTab=readme) a Hardhat plugin for safe use of CREATE2.
     - [create2deployer](https://github.com/pcaversaccio/create2deployer) smart contract deployed across 20 EVM chains to help with CREATE2 deployments. 
-1. Use [Layer0](https://layerzero.gitbook.io/docs/guides/master/how-to-send-a-message), [Connext/Nomad](https://twitter.com/ConnextWeekly/status/1539292404834086918) or [Multichain](https://docs.multichain.org/developer-guide/anycall) cross chain messaging to enable a DAO to initiate transactions from its native deployment chain (e.g. Arbitrum One) to any of its vaults deployed on the same or other ETH secured chains. Specifically enable:
+1. Use [Layer0](https://layerzero.gitbook.io/docs/guides/master/how-to-send-a-message), [Connext/Nomad](https://twitter.com/ConnextWeekly/status/1539292404834086918) or [Multichain](https://docs.multichain.org/developer-guide/anycall) cross chain messaging to enable a DAO to initiate transactions from its native deployment chain (e.g. Arbitrum One) to any of its vaults deployed on other (not its native) ETH secured chains. (DAO to xVault on same native chain do not need a bridge.) Specifically enable:
     - Transfering assets from any DAO vault (e.g. Optimism) to any address on the same chain (Optimism) or (optional) other ETH secured chains (e.g. zkSync).
     - Bridging assets from a DAO vault on one chain to a DAO vault on another chain.
     - Staking assets from a DAO vault.
-    - DAO would fund these transactions with the native gas of the chain it's deployed on. Connext will handle payments to relayers and bridges to complete the transactions on target chains.
+    - DAO would fund these transactions with the native gas of the chain it's deployed on. Bridge provider will handle payments to relayers and bridges to complete the transactions on target chains.
 
 
 # Downstream Applications
