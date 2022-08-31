@@ -22,6 +22,11 @@ How does a DAO (and specifically a KaliDAO) manage a treasury assets across mult
 - [Optimism to Wintermute transaction lost 20M](https://cryptobriefing.com/wintermute-makes-optimistic-assumption-loses-20m-optimism-tokens/).
 - User on-ramp providers such as Coinbase Pay and Ramp from traditional finance to web3 is only available on [some L2 chains](https://docs.cloud.coinbase.com/pay-sdk/docs/layer2). This prevents DAOs hosted on other L2 chains from easily onramping trad fiat users.
 
+The following diagram illustrates the key concepts of `xVault`.
+
+![xVault - Omnichain DAO Treasury drawio](https://user-images.githubusercontent.com/2234901/187790422-81ffcb35-c73d-432d-a41e-89a881825ddb.png)
+
+
 # Requirements
 
 ## Same deterministic address on all EVM chains
