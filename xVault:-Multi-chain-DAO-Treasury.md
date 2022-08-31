@@ -20,6 +20,7 @@ How does a DAO (and specifically a KaliDAO) manage a treasury assets across mult
     - Funds from the example above were sent to the correct DAO address `0x28feac06dc72188b385478b507f7c7a39a7026d5` but not on the DAO native chain where the [DAO smart contract was deployed (Arbitrum One)](0x28feac06dc72188b385478b507f7c7a39a7026d5). Instead funds were sent to L1, zkSync and Polygon. None of the funds can be accessed by the DAO now.
 - [LexDAO discussion](https://discord.com/channels/682960432272506907/900411400491524106/998084170666475520) on shuffling funds from multi-sigs to DAO governed contracts on multiple chains.
 - [Optimism to Wintermute transaction lost 20M](https://cryptobriefing.com/wintermute-makes-optimistic-assumption-loses-20m-optimism-tokens/).
+- User on-ramp providers such as Coinbase Pay and Ramp from traditional finance to web3 is only available on [some L2 chains](https://docs.cloud.coinbase.com/pay-sdk/docs/layer2). This prevents DAOs hosted on other L2 chains from easily onramping trad fiat users.
 
 # Requirements
 
